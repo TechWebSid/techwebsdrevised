@@ -20,18 +20,22 @@ const outfit = Outfit({
 
 export const metadata = {
   metadataBase: new URL("https://techwebsid.in"),
+  applicationName: "TechWebSid",
   title: {
-    default: "TechWebSid — Premium Web Design & Full-Stack Development Studio | India",
+    default: "TechWebSid — Web Design & Full-Stack Development Studio | India",
     template: "%s | TechWebSid",
   },
   description:
-    "TechWebSid is a boutique digital studio founded by Siddharth Srivastava in India. We design and engineer lightning-fast Next.js websites, high-converting online stores, and bespoke web platforms for ambitious businesses and startups worldwide.",
+    "TechWebSid is a boutique web design and full-stack development studio founded by Siddharth Srivastava in Lucknow, India. We build lightning-fast Next.js websites, online stores, and custom web platforms for businesses worldwide.",
   keywords: [
     "techwebsid",
     "TechWebSid",
     "techwebsid.in",
+    "TechWebSid Studio",
     "Siddharth Srivastava",
+    "Siddharth Srivastava Web Developer",
     "Web Developer India",
+    "Web Developer Lucknow",
     "Hire Web Developer India",
     "Next.js Developer India",
     "Full Stack Developer India",
@@ -44,32 +48,40 @@ export const metadata = {
     "React Web Developer India",
     "Modern Web Design India",
   ],
-  authors: [{ name: "Siddharth Srivastava", url: "https://techwebsid.in" }],
+  authors: [{ name: "Siddharth Srivastava", url: "https://techwebsid.in/about" }],
   creator: "Siddharth Srivastava",
   publisher: "TechWebSid",
+  category: "technology",
+  referrer: "origin-when-cross-origin",
   formatDetection: {
     email: true,
     address: true,
     telephone: true,
   },
-  alternates: {
-    canonical: "https://techwebsid.in",
-  },
   openGraph: {
-    title: "TechWebSid — High-Performance Web Design & Engineering Studio | India",
+    title: "TechWebSid — High-Performance Web Design & Engineering Studio",
     description:
-      "Modern, ultra-fast business websites, e-commerce stores, and custom web platforms built directly by Siddharth Srivastava for clients worldwide.",
+      "Modern, ultra-fast business websites, e-commerce stores, and custom web platforms built directly by Siddharth Srivastava at TechWebSid for clients worldwide.",
     url: "https://techwebsid.in",
     siteName: "TechWebSid",
     locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "TechWebSid — Web Design & Full-Stack Development Studio",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "TechWebSid — Web Design & Full-Stack Development Studio | India",
+    title: "TechWebSid — Web Design & Full-Stack Development Studio",
     description:
-      "High-converting Next.js websites, online stores, and digital products engineered directly by Siddharth Srivastava for clients worldwide with zero agency overhead.",
+      "High-converting Next.js websites, online stores, and digital products engineered directly by Siddharth Srivastava at TechWebSid.",
     creator: "@techwebsid",
+    images: ["/twitter-image"],
   },
   robots: {
     index: true,
@@ -85,30 +97,57 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
-  // Comprehensive Structured Data (JSON-LD) for Search Engine Dominance
+  // Comprehensive Structured Data (JSON-LD) for Brand & Entity Recognition
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Person",
+        "@id": "https://techwebsid.in/#person",
+        name: "Siddharth Srivastava",
+        url: "https://techwebsid.in/about",
+        jobTitle: "Founder & Principal Full-Stack Engineer",
+        worksFor: {
+          "@id": "https://techwebsid.in/#organization",
+        },
+        knowsAbout: [
+          "Next.js",
+          "React",
+          "Full-Stack Web Development",
+          "Technical SEO",
+          "E-Commerce Architecture",
+          "UI/UX Design",
+        ],
+        sameAs: [
+          "https://linkedin.com/in/techwebsid",
+          "https://github.com/techwebsid",
+          "https://twitter.com/techwebsid",
+        ],
+      },
+      {
         "@type": "Organization",
         "@id": "https://techwebsid.in/#organization",
         name: "TechWebSid",
-        alternateName: ["TechWebSid Digital Studio", "TechWebSid Agency"],
+        alternateName: ["techwebsid", "techwebsid.in", "TechWebSid Digital Studio"],
         url: "https://techwebsid.in",
+        description:
+          "Boutique web design and full-stack Next.js development studio founded by Siddharth Srivastava in India, serving businesses globally.",
+        email: "techwebsid@gmail.com",
+        telephone: "+91-8957035412",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Lucknow",
+          addressRegion: "Uttar Pradesh",
+          addressCountry: "IN",
+        },
         logo: {
           "@type": "ImageObject",
-          url: "https://techwebsid.in/favicon.ico",
+          url: "https://techwebsid.in/icon",
+          width: 512,
+          height: 512,
         },
         founder: {
-          "@type": "Person",
           "@id": "https://techwebsid.in/#person",
-          name: "Siddharth Srivastava",
-          jobTitle: "Principal Software Architect & Full-Stack Developer",
-          sameAs: [
-            "https://linkedin.com/in/techwebsid",
-            "https://github.com/techwebsid",
-            "https://twitter.com/techwebsid",
-          ],
         },
         sameAs: [
           "https://linkedin.com/in/techwebsid",
@@ -122,18 +161,22 @@ export default function RootLayout({ children }) {
         "@id": "https://techwebsid.in/#service",
         name: "TechWebSid — Web Design & Development Studio",
         url: "https://techwebsid.in",
-        image: "https://techwebsid.in/favicon.ico",
+        image: "https://techwebsid.in/opengraph-image",
+        description:
+          "Custom business websites, e-commerce stores, SaaS platforms, and technical SEO engineered with Next.js by Siddharth Srivastava.",
         address: {
           "@type": "PostalAddress",
+          addressLocality: "Lucknow",
+          addressRegion: "Uttar Pradesh",
           addressCountry: "IN",
         },
         areaServed: [
-          { "@type": "Country", "name": "India" },
-          { "@type": "Country", "name": "United States" },
-          { "@type": "Country", "name": "United Kingdom" },
-          { "@type": "Country", "name": "Canada" },
-          { "@type": "Country", "name": "Australia" },
-          { "@type": "Country", "name": "United Arab Emirates" },
+          { "@type": "Country", name: "India" },
+          { "@type": "Country", name: "United States" },
+          { "@type": "Country", name: "United Kingdom" },
+          { "@type": "Country", name: "Canada" },
+          { "@type": "Country", name: "Australia" },
+          { "@type": "Country", name: "United Arab Emirates" },
         ],
         priceRange: "$$",
         openingHours: "Mo-Sa 09:00-20:00",
@@ -142,19 +185,45 @@ export default function RootLayout({ children }) {
         founder: {
           "@id": "https://techwebsid.in/#person",
         },
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: "TechWebSid Web Engineering Services",
+          itemListElement: [
+            {
+              "@type": "Offer",
+              itemOffered: {
+                "@type": "Service",
+                name: "Bespoke Next.js Website & SaaS Development",
+              },
+            },
+            {
+              "@type": "Offer",
+              itemOffered: {
+                "@type": "Service",
+                name: "E-Commerce & Commercial Catalog Platforms",
+              },
+            },
+            {
+              "@type": "Offer",
+              itemOffered: {
+                "@type": "Service",
+                name: "Website Speed Optimization & Technical SEO",
+              },
+            },
+          ],
+        },
       },
       {
         "@type": "WebSite",
         "@id": "https://techwebsid.in/#website",
         url: "https://techwebsid.in",
         name: "TechWebSid",
+        alternateName: ["techwebsid", "techwebsid.in", "TechWebSid Studio"],
+        description:
+          "Official website of TechWebSid — web design and full-stack development studio by Siddharth Srivastava.",
+        inLanguage: "en-US",
         publisher: {
           "@id": "https://techwebsid.in/#organization",
-        },
-        potentialAction: {
-          "@type": "SearchAction",
-          target: "https://techwebsid.in/?q={search_term_string}",
-          "query-input": "required name=search_term_string",
         },
       },
     ],

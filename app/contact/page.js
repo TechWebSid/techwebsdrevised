@@ -1,15 +1,41 @@
-"use client";
-
 import React from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ContactSection from "@/components/ContactSection";
 import FaqSection from "@/components/FaqSection";
-import { Sparkles, ShieldCheck, Clock, CheckCircle2 } from "lucide-react";
+import { Sparkles, CheckCircle2 } from "lucide-react";
+
+export const metadata = {
+  title: "Contact TechWebSid — Get a Free Website Quote",
+  description:
+    "Contact Siddharth Srivastava at TechWebSid for a free website estimate, technical consultation, or redesign quote. Direct WhatsApp and email response within 12 hours.",
+  alternates: {
+    canonical: "https://techwebsid.in/contact",
+  },
+  openGraph: {
+    title: "Contact TechWebSid | Direct Founder Consultation",
+    description:
+      "Get a detailed architectural response and free website quote from Siddharth Srivastava at TechWebSid within 12 hours.",
+    url: "https://techwebsid.in/contact",
+  },
+};
+
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://techwebsid.in" },
+    { "@type": "ListItem", position: 2, name: "Contact", item: "https://techwebsid.in/contact" },
+  ],
+};
 
 export default function ContactPage() {
   return (
     <main className="min-h-screen bg-[#0f111a] text-white selection:bg-purple-500 selection:text-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
       <Navbar />
 
       {/* Hero Intro */}
@@ -19,14 +45,14 @@ export default function ContactPage() {
         </div>
 
         <h1 className="text-5xl sm:text-7xl lg:text-8xl font-black tracking-tight text-white leading-[1.04] max-w-5xl">
-          Let's Architect Your <br />
+          Let&apos;s Architect Your <br />
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-fuchsia-300 to-indigo-200">
             Digital Advantage.
           </span>
         </h1>
 
         <p className="mt-6 text-base sm:text-xl text-slate-300 max-w-2xl leading-relaxed">
-          Zero account managers. Zero automated rejection emails. Tell us what you need and get a detailed architectural response from Siddharth within 12 hours.
+          Zero account managers. Zero automated rejection emails. Tell us what you need and get a detailed architectural response from Siddharth at TechWebSid within 12 hours.
         </p>
 
         {/* Guarantees Row */}
