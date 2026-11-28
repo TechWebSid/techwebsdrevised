@@ -131,7 +131,7 @@ export default function RootLayout({ children }) {
         alternateName: ["techwebsid", "techwebsid.in", "TechWebSid Digital Studio"],
         url: "https://techwebsid.in",
         description:
-          "Boutique web design and full-stack Next.js development studio founded by Siddharth Srivastava in India, serving businesses globally.",
+          "Boutique web design and full-stack Next.js development studio founded by Siddharth Srivastava in India, working directly with international clients in the United States, UK, Canada, Australia, and UAE.",
         email: "techwebsid@gmail.com",
         telephone: "+91-8957035412",
         address: {

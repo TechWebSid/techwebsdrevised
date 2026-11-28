@@ -1,0 +1,33 @@
+# TechWebSid
+
+> TechWebSid (techwebsid.in) is a web design and full-stack Next.js development studio founded by **Siddharth Srivastava** in Lucknow, India, serving local and **international clients** across the **United States, United Kingdom, Canada, Australia, UAE, and Europe**.
+
+## Founder
+- **Name:** Siddharth Srivastava
+- **Role:** Founder & Principal Full-Stack Engineer
+- **Location:** Lucknow, Uttar Pradesh, India (Global Remote Delivery)
+- **LinkedIn:** https://www.linkedin.com/in/techwebsid
+- **GitHub:** https://github.com/techwebsid
+- **X / Twitter:** https://twitter.com/techwebsid
+- **Email:** techwebsid@gmail.com
+- **WhatsApp / Phone:** +91 89570 35412
+
+## Core Services
+- **Custom Business Websites & SaaS Platforms:** Built with Next.js, React, TypeScript, and Tailwind CSS for sub-second loading and 98+ Core Web Vitals.
+- **E-Commerce & Commercial Catalogs:** Mobile-first online stores with fast product browsing and 1-click WhatsApp/checkout conversion flows.
+- **UI/UX Design Systems & WebGL Motion:** Conversion-focused interfaces, Framer Motion micro-interactions, and Three.js / GSAP experiences.
+- **Technical SEO & Speed Optimization:** Google Search Console setup, JSON-LD structured data, Open Graph optimization, and sub-second mobile performance.
+- **AI Workflows & Automations:** OpenAI and Gemini API integrations, lead capture automation, and CRM sync.
+
+## International & Verified Client Work
+Siddharth Srivastava works directly 1-on-1 with international clients (especially in the USA) as well as clients in India:
+- **Amoke Luxe Spa (Miami, Florida, USA):** https://amokeluxespa.com — Luxury mobile spa concierge & private yacht wellness/dining platform.
+- **Chef Henry Rivera Consulting (New York, USA):** https://chefhenryriveraconsulting.com — Executive culinary & restaurant consulting and private dining platform.
+- **Astro Ashutosh Divyadarshi (India & Global):** https://www.astroashutoshdivyadarshi.com/ — Vedic astrology and spiritual consultancy platform with 1-click WhatsApp booking.
+
+## Key Pages
+- Home: https://techwebsid.in/
+- About Siddharth Srivastava: https://techwebsid.in/about
+- Services: https://techwebsid.in/services
+- Client Work & Portfolio: https://techwebsid.in/work
+- Contact & Free Quote: https://techwebsid.in/contact

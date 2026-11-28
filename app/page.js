@@ -26,10 +26,18 @@ const faqJsonLd = {
   mainEntity: [
     {
       "@type": "Question",
+      name: "Who is the founder of TechWebSid and what services does he offer?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "TechWebSid is founded by Siddharth Srivastava, a full-stack web developer and principal engineer based in India. He specializes in high-performance Next.js business websites, e-commerce stores, conversion UI/UX design, AI integrations, and technical Google SEO.",
+      },
+    },
+    {
+      "@type": "Question",
       name: "Do you work with international clients outside India?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, absolutely! TechWebSid regularly partners with founders, businesses, and agencies across the United States, UK, Europe, Australia, UAE, and Canada via WhatsApp, Slack, and Google Meet.",
+        text: "Yes, absolutely! Siddharth Srivastava and TechWebSid work with international clients across the United States (including Miami and New York businesses like Amoke Luxe Spa and Chef Henry Rivera Consulting), UK, Europe, Australia, UAE, and Canada via WhatsApp, Slack, and Google Meet.",
       },
     },
     {
