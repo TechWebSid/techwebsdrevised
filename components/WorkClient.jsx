@@ -34,7 +34,7 @@ export default function WorkClient() {
     {
       id: "astro-ashutosh",
       title: "Astro Ashutosh Divyadarshi",
-      clientType: "Astrologer & Spiritual Consultancy",
+      clientType: "India & Global • Astrology",
       category: "Client Websites",
       liveUrl: "https://www.astroashutoshdivyadarshi.com/",
       displayUrl: "astroashutoshdivyadarshi.com",
@@ -53,6 +53,52 @@ export default function WorkClient() {
       accentBg: "bg-amber-500/15 border-amber-500/30",
       accentBorder: "group-hover:border-amber-400/60",
       icon: Compass,
+    },
+    {
+      id: "amoke-luxe-spa",
+      title: "Amoke Luxe Spa",
+      clientType: "Miami, USA • Luxury Spa",
+      category: "Client Websites",
+      liveUrl: "https://amokeluxespa.com",
+      displayUrl: "amokeluxespa.com",
+      tagline: "Premier luxury mobile spa concierge in Miami, Florida — delivering restorative massage therapy, couples escapes, and private yacht wellness & dining experiences.",
+      impact: "USA Luxury Brand",
+      speed: "0.8s Mobile Load",
+      highlights: [
+        "Luxury mobile-first concierge experience for hotels, Airbnbs & yachts",
+        "Showcases mobile massage therapy, couples escapes & yacht charters",
+        "High-trust visual aesthetic tailored for US luxury clientele",
+        "Sub-second edge-cached delivery across the United States"
+      ],
+      tags: ["USA Client", "Miami Luxury Spa", "Yacht Wellness", "Mobile First", "Concierge Booking"],
+      gradient: "from-[#26111c] via-[#361626] to-[#12070d]",
+      accentColor: "text-rose-400",
+      accentBg: "bg-rose-500/15 border-rose-500/30",
+      accentBorder: "group-hover:border-rose-400/60",
+      icon: Sparkles,
+    },
+    {
+      id: "chef-henry-rivera",
+      title: "Chef Henry Rivera Consulting",
+      clientType: "New York, USA • Culinary",
+      category: "Client Websites",
+      liveUrl: "https://chefhenryriveraconsulting.com",
+      displayUrl: "chefhenryriveraconsulting.com",
+      tagline: "Executive culinary & restaurant consulting platform for NYC's Chef Henry Rivera (30+ years experience) — covering restaurant openings, kitchen systems & private dining.",
+      impact: "USA Executive Client",
+      speed: "0.7s Mobile Load",
+      highlights: [
+        "Positions 30+ years of NYC & Long Island executive kitchen leadership",
+        "Dedicated inquiry flows for restaurant consulting & private chef events",
+        "Highlights food-cost control, menu engineering & staff training",
+        "Engineered for fast mobile browsing and Google search visibility"
+      ],
+      tags: ["USA Client", "NYC Culinary Consulting", "Private Dining", "Lead Generation", "Google SEO"],
+      gradient: "from-[#0f221c] via-[#153027] to-[#07120e]",
+      accentColor: "text-emerald-400",
+      accentBg: "bg-emerald-500/15 border-emerald-500/30",
+      accentBorder: "group-hover:border-emerald-400/60",
+      icon: Code2,
     },
     {
       id: "obys-agency",
@@ -179,13 +225,13 @@ export default function WorkClient() {
             Real websites and high-performance applications designed and engineered directly by Siddharth Srivastava at TechWebSid. Click on any project to experience the live site in action.
           </p>
 
-          {/* Filter Pills */}
-          <div className="mt-10 flex flex-wrap justify-center items-center gap-2 p-1.5 rounded-2xl bg-white/[0.04] border border-white/10 max-w-2xl mx-auto backdrop-blur-xl">
+          {/* Filter Pills - Mobile Friendly */}
+          <div className="mt-8 sm:mt-10 flex flex-wrap justify-center items-center gap-2 p-2 rounded-2xl bg-white/[0.04] border border-white/10 max-w-2xl mx-auto backdrop-blur-xl">
             {categories.map((cat) => (
               <button
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
-                className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all ${
+                className={`px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all ${
                   selectedCategory === cat
                     ? "bg-[#6938ef] text-white shadow-lg shadow-purple-600/30"
                     : "text-slate-400 hover:text-white hover:bg-white/5"
@@ -199,8 +245,8 @@ export default function WorkClient() {
       </section>
 
       {/* Projects Grid Container */}
-      <section className="relative z-10 max-w-6xl mx-auto px-6 sm:px-10 pb-28">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-10 pb-24 sm:pb-28">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
           <AnimatePresence mode="popLayout">
             {filteredProjects.map((proj, idx) => {
               const Icon = proj.icon;
@@ -212,19 +258,19 @@ export default function WorkClient() {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, scale: 0.95 }}
                   transition={{ duration: 0.4, delay: idx * 0.08 }}
-                  className={`group relative rounded-[28px] p-7 sm:p-9 bg-gradient-to-br ${proj.gradient} border border-white/10 ${proj.accentBorder} shadow-[0_20px_50px_rgba(0,0,0,0.5)] hover:shadow-[0_25px_60px_rgba(105,56,239,0.2)] transition-all duration-300 flex flex-col justify-between overflow-hidden`}
+                  className={`group relative rounded-[24px] sm:rounded-[28px] p-5 sm:p-9 bg-gradient-to-br ${proj.gradient} border border-white/10 ${proj.accentBorder} shadow-[0_20px_50px_rgba(0,0,0,0.5)] hover:shadow-[0_25px_60px_rgba(105,56,239,0.2)] transition-all duration-300 flex flex-col justify-between overflow-hidden`}
                 >
                   {/* Subtle Sub-Surface Glow */}
                   <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full blur-3xl pointer-events-none group-hover:scale-125 transition-transform duration-500" />
 
                   <div>
                     {/* Card Header: Category & Live Indicator */}
-                    <div className="flex items-center justify-between gap-3 pb-5 border-b border-white/10">
-                      <div className="flex items-center gap-2">
-                        <div className={`p-2 rounded-xl ${proj.accentBg}`}>
+                    <div className="flex flex-wrap items-center justify-between gap-2.5 pb-4 sm:pb-5 border-b border-white/10">
+                      <div className="flex items-center gap-2 min-w-0">
+                        <div className={`p-2 rounded-xl shrink-0 ${proj.accentBg}`}>
                           <Icon className={`w-4 h-4 ${proj.accentColor}`} />
                         </div>
-                        <span className="text-xs font-black uppercase tracking-wider text-slate-300">
+                        <span className="text-[11px] sm:text-xs font-black uppercase tracking-wider text-slate-300 truncate">
                           {proj.clientType}
                         </span>
                       </div>
@@ -234,7 +280,7 @@ export default function WorkClient() {
                         href={proj.liveUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-bold text-white transition-all group-hover:scale-105"
+                        className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-bold text-white transition-all group-hover:scale-105 shrink-0"
                       >
                         <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                         <span>Live Site</span>

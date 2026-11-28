@@ -83,12 +83,12 @@ export default function HeroSection() {
     setSimulationState("lead");
   };
 
-  // Live Showcase Data for 3 Real Business Types
+  // Live Showcase Data for 3 Real Client Projects
   const showcaseTabs = {
     local: {
       id: "local",
-      title: "Consultant & Local Services",
-      badge: "Astrology • Healthcare • Professional Practices",
+      title: "Astro Ashutosh",
+      badge: "India & Global • Astrology Consultancy",
       previewName: "Astro Ashutosh Divyadarshi",
       previewSub: "Trusted by Clients in India & Worldwide (astroashutoshdivyadarshi.com)",
       rating: "4.9 ★ (1,500+ Consultations Booked)",
@@ -105,45 +105,45 @@ export default function HeroSection() {
       tagColor: "bg-amber-500/15 text-amber-300 border-amber-500/30",
       accentGlow: "from-amber-600/20 to-orange-600/10",
     },
-    store: {
-      id: "store",
-      title: "E-Commerce & Retail",
-      badge: "Commercial Catalog • Retail • B2B Sales",
-      previewName: "Shree Shyam Sales",
-      previewSub: "Commercial Sales & Retail Catalog (shreeshyamsales.vercel.app)",
-      rating: "4.8 ★ (Commercial Catalog Inquiries)",
-      headline: "Modern Commercial & Retail Products Catalog Delivered Fast",
-      ctaLabel: "Click To Test: WhatsApp Catalog Order",
-      notificationMsg: "🛍️ WhatsApp Order Alert: 'Shree Shyam Sales: New commercial order inquiry received via catalog!'",
-      impactStat: "+180% Inquiries",
-      impactDesc: "Fast product browsing with instant 1-tap WhatsApp commercial orders",
+    spa: {
+      id: "spa",
+      title: "Amoke Luxe Spa (USA)",
+      badge: "Miami, USA • Luxury Mobile Spa & Yacht Wellness",
+      previewName: "Amoke Luxe Spa",
+      previewSub: "Miami Luxury Mobile Spa Concierge (amokeluxespa.com)",
+      rating: "5.0 ★ (Miami, Florida • USA Client)",
+      headline: "Luxury Mobile Massage, Couples Escapes & Private Yacht Wellness",
+      ctaLabel: "Click To Test: Concierge Booking",
+      notificationMsg: "✨ USA Booking Alert: 'Amoke Luxe Spa: New Floating Couples Yacht Experience inquiry in Miami!'",
+      impactStat: "USA Luxury Brand",
+      impactDesc: "High-converting luxury concierge experience built for mobile & desktop bookings",
       features: [
-        { label: "Mobile-First Catalog Experience", desc: "Customers browse items effortlessly on any mobile device" },
-        { label: "1-Click Direct WhatsApp Ordering", desc: "Direct commercial ordering without cart abandonment friction" },
-        { label: "Instant Order Alert to Founder", desc: "Get pinged on WhatsApp the second an inquiry arrives" },
+        { label: "Luxury Mobile-First Experience", desc: "Effortless browsing for hotel, Airbnb, and yacht clients in Miami" },
+        { label: "Instant Package & Booking Flows", desc: "Clear presentation of spa therapies, couples escapes & yacht dining" },
+        { label: "Sub-Second Global Delivery", desc: "Fast edge-cached performance across the United States" },
+      ],
+      tagColor: "bg-rose-500/15 text-rose-300 border-rose-500/30",
+      accentGlow: "from-rose-600/20 to-amber-600/10",
+    },
+    chef: {
+      id: "chef",
+      title: "Chef Henry Rivera (USA)",
+      badge: "New York, USA • Culinary & Restaurant Consulting",
+      previewName: "Chef Henry Rivera Consulting",
+      previewSub: "NYC Culinary Consulting & Private Dining (chefhenryriveraconsulting.com)",
+      rating: "30+ Yrs NYC Experience • USA Client",
+      headline: "Hands-On Kitchen Leadership, Restaurant Systems & Private Dining",
+      ctaLabel: "Click To Test: Consulting Inquiry",
+      notificationMsg: "🍽️ USA Lead Alert: 'Chef Henry Rivera: New NYC restaurant consulting & private dining request!'",
+      impactStat: "NYC Authority Site",
+      impactDesc: "Executive-grade digital presence for restaurant openings and private chef bookings",
+      features: [
+        { label: "Executive Authority Positioning", desc: "Showcases 30+ years of NYC & Long Island culinary leadership" },
+        { label: "Conversion-Focused Inquiry Flow", desc: "Captures restaurant consulting & private event leads seamlessly" },
+        { label: "Google-Ready Technical SEO", desc: "Structured cleanly for high-intent culinary consulting searches" },
       ],
       tagColor: "bg-emerald-500/15 text-emerald-300 border-emerald-500/30",
       accentGlow: "from-emerald-600/20 to-teal-600/10",
-    },
-    brand: {
-      id: "brand",
-      title: "Creative Agency & Web Apps",
-      badge: "Obys Agency • VisionTalk • Sid-Port",
-      previewName: "Obys Agency & VisionTalk",
-      previewSub: "Awwwards-Level Digital Studios & Real-Time Video Conferencing",
-      rating: "Awwwards-Level Digital Craft",
-      headline: "Next-Generation Digital Experiences Engineered for Real Scale",
-      ctaLabel: "Click To Test: Live Application",
-      notificationMsg: "🚀 Live Inbound Inquiry: 'Client requesting high-end creative platform like Obys Agency!'",
-      impactStat: "60 FPS Fluid Motion",
-      impactDesc: "High-trust creative craft that commands premium market authority",
-      features: [
-        { label: "Awwwards-Caliber Kinetic Motion", desc: "Gives your brand the polished, high-end look of industry leaders" },
-        { label: "Real-Time WebRTC Architecture", desc: "Low-latency HD video conferencing and interactive web systems" },
-        { label: "100% Full Ownership", desc: "No monthly lock-in fees or agency hostagetaking — you own everything" },
-      ],
-      tagColor: "bg-purple-500/15 text-purple-300 border-purple-500/30",
-      accentGlow: "from-purple-600/20 to-indigo-600/10",
     },
   };
 
@@ -340,28 +340,28 @@ export default function HeroSection() {
         >
           <motion.div
             style={{ rotateX, rotateY }}
-            className="relative rounded-3xl p-6 sm:p-8 bg-[#10121d] text-white border border-slate-800 shadow-[0_25px_60px_rgba(15,23,42,0.25)] overflow-hidden transition-all duration-200"
+            className="relative rounded-3xl p-4 sm:p-8 bg-[#10121d] text-white border border-slate-800 shadow-[0_25px_60px_rgba(15,23,42,0.25)] overflow-hidden transition-all duration-200"
           >
             {/* Ambient Background Aura inside card */}
             <div className={`absolute top-0 right-0 w-80 h-80 bg-gradient-to-b ${currentShowcase.accentGlow} rounded-full blur-3xl pointer-events-none transition-colors duration-500`} />
 
             {/* Window Top Bar: Business Type Selector Tabs */}
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-6 border-b border-slate-800/90 gap-4">
-              <div className="flex items-center gap-2.5">
-                <div className="w-3 h-3 rounded-full bg-rose-500/80" />
-                <div className="w-3 h-3 rounded-full bg-amber-500/80" />
-                <div className="w-3 h-3 rounded-full bg-emerald-500/80" />
-                <span className="text-xs font-bold text-slate-400 pl-2">
-                  Interactive Preview: Click to Test Live Features
+            <div className="flex flex-col lg:flex-row lg:items-center justify-between pb-5 sm:pb-6 border-b border-slate-800/90 gap-3.5 sm:gap-4">
+              <div className="flex items-center gap-2">
+                <div className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-rose-500/80 shrink-0" />
+                <div className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-amber-500/80 shrink-0" />
+                <div className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-emerald-500/80 shrink-0" />
+                <span className="text-[11px] sm:text-xs font-bold text-slate-400 pl-1.5 truncate">
+                  Interactive Preview: Tap a Real Client
                 </span>
               </div>
 
-              {/* 3 Real Business Tabs */}
-              <div className="flex items-center gap-1.5 p-1 bg-[#181a2b] rounded-2xl border border-slate-800 overflow-x-auto no-scrollbar">
+              {/* 3 Real Client Tabs - Mobile Friendly Wrap/Grid */}
+              <div className="grid grid-cols-1 sm:grid-cols-3 lg:flex items-center gap-1.5 p-1.5 bg-[#181a2b] rounded-2xl border border-slate-800 w-full lg:w-auto">
                 {[
                   { id: "local", label: "Astro Ashutosh", icon: Building2 },
-                  { id: "store", label: "Shree Shyam Sales", icon: ShoppingBag },
-                  { id: "brand", label: "Obys & VisionTalk", icon: Star },
+                  { id: "spa", label: "Amoke Luxe Spa (USA)", icon: Sparkles },
+                  { id: "chef", label: "Chef Henry Rivera (USA)", icon: Star },
                 ].map((tab) => {
                   const Icon = tab.icon;
                   return (
@@ -371,13 +371,13 @@ export default function HeroSection() {
                         setActiveTab(tab.id);
                         setSimulationState(null);
                       }}
-                      className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all whitespace-nowrap active:scale-95 ${
+                      className={`inline-flex items-center justify-center gap-1.5 px-3 py-2 sm:py-1.5 rounded-xl text-xs font-bold transition-all whitespace-nowrap active:scale-95 ${
                         activeTab === tab.id
                           ? "bg-[#6938ef] text-white shadow-md shadow-purple-600/30"
-                          : "text-slate-400 hover:text-white"
+                          : "text-slate-400 hover:text-white hover:bg-white/5"
                       }`}
                     >
-                      <Icon className="w-3.5 h-3.5" />
+                      <Icon className="w-3.5 h-3.5 shrink-0" />
                       <span>{tab.label}</span>
                     </button>
                   );
@@ -386,10 +386,10 @@ export default function HeroSection() {
             </div>
 
             {/* Live Interactive Business Mockup Panel */}
-            <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center mt-6">
+            <div className="grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-center mt-5 sm:mt-6">
               
               {/* Left Column: Live Website Mockup Card with Interactive Actions */}
-              <div className="md:col-span-6 bg-[#16182a] rounded-2xl p-6 border border-slate-700/80 shadow-inner flex flex-col justify-between relative overflow-hidden">
+              <div className="md:col-span-6 bg-[#16182a] rounded-2xl p-4 sm:p-6 border border-slate-700/80 shadow-inner flex flex-col justify-between relative overflow-hidden">
                 
                 {/* Simulated Floating Alert Overlay */}
                 <AnimatePresence>
@@ -458,12 +458,12 @@ export default function HeroSection() {
                 </AnimatePresence>
 
                 <div>
-                  <div className="flex items-center justify-between gap-2 pb-4 border-b border-slate-800">
+                  <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-800">
                     <div>
                       <span className="text-[10px] font-black uppercase tracking-wider text-purple-400 block">
                         Live Preview Simulation
                       </span>
-                      <h4 className="text-lg font-black text-white mt-0.5">
+                      <h4 className="text-base sm:text-lg font-black text-white mt-0.5">
                         {currentShowcase.previewName}
                       </h4>
                     </div>
@@ -471,7 +471,7 @@ export default function HeroSection() {
                     <button
                       onClick={handleRunSpeedTest}
                       title="Click to test loading speed"
-                      className="text-[10px] font-bold text-emerald-400 bg-emerald-500/15 hover:bg-emerald-500/25 px-2.5 py-1 rounded-full border border-emerald-500/30 flex items-center gap-1 transition-colors"
+                      className="text-[10px] font-bold text-emerald-400 bg-emerald-500/15 hover:bg-emerald-500/25 px-2.5 py-1.5 rounded-full border border-emerald-500/30 flex items-center gap-1 transition-colors shrink-0"
                     >
                       <Zap className="w-3 h-3 text-emerald-400 animate-pulse" />
                       <span>Test Speed (0.7s)</span>
@@ -547,7 +547,7 @@ export default function HeroSection() {
                     prefetch={true}
                     className="inline-flex items-center gap-2 text-xs font-bold text-purple-400 hover:text-purple-300 transition-colors"
                   >
-                    <span>View all 5 live projects with direct links</span>
+                    <span>View all live client projects with direct links</span>
                     <ArrowUpRight className="w-4 h-4" />
                   </Link>
                 </div>

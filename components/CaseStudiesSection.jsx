@@ -30,20 +30,56 @@ export default function CaseStudiesSection() {
     {
       id: "astro-ashutosh",
       title: "Astro Ashutosh Divyadarshi",
-      clientType: "Astrologer & Spiritual Consultancy",
+      clientType: "India & Global • Astrology",
       category: "Client Websites",
       liveUrl: "https://www.astroashutoshdivyadarshi.com/",
       displayUrl: "astroashutoshdivyadarshi.com",
       tagline: "High-trust astrology and spiritual consultancy platform with 1-click WhatsApp consultation booking, horoscope readings, and client testimonials.",
       metrics: "1,500+ Bookings",
       speed: "0.7s Mobile Load",
-      tags: ["Astrology Platform", "WhatsApp Booking", "Kundli Analysis", "Mobile First", "Google SEO"],
+      tags: ["Astrology Platform", "WhatsApp Booking", "Google SEO"],
       cardBg: "from-[#22170b] via-[#1a1106] to-[#0d0903]",
       accentColor: "text-amber-400",
       accentBorder: "group-hover:border-amber-400/60",
       badgeBg: "bg-amber-500/15 text-amber-300 border-amber-500/30",
       glow: "bg-amber-500/20",
       icon: Compass,
+    },
+    {
+      id: "amoke-luxe-spa",
+      title: "Amoke Luxe Spa",
+      clientType: "Miami, USA • Luxury Spa",
+      category: "Client Websites",
+      liveUrl: "https://amokeluxespa.com",
+      displayUrl: "amokeluxespa.com",
+      tagline: "Premier luxury mobile spa concierge in Miami, Florida — featuring mobile massage therapy, couples escapes, and private yacht wellness & dining packages.",
+      metrics: "USA Luxury Client",
+      speed: "0.8s Mobile Load",
+      tags: ["USA Client", "Luxury Concierge", "Mobile Booking"],
+      cardBg: "from-[#26111c] via-[#1c0c15] to-[#0f060b]",
+      accentColor: "text-rose-400",
+      accentBorder: "group-hover:border-rose-400/60",
+      badgeBg: "bg-rose-500/15 text-rose-300 border-rose-500/30",
+      glow: "bg-rose-500/20",
+      icon: Sparkles,
+    },
+    {
+      id: "chef-henry-rivera",
+      title: "Chef Henry Rivera Consulting",
+      clientType: "New York, USA • Culinary",
+      category: "Client Websites",
+      liveUrl: "https://chefhenryriveraconsulting.com",
+      displayUrl: "chefhenryriveraconsulting.com",
+      tagline: "Executive culinary & restaurant consulting platform for NYC's Chef Henry Rivera (30+ years experience) — showcasing kitchen systems, menu strategy & private dining.",
+      metrics: "USA Executive Client",
+      speed: "0.7s Mobile Load",
+      tags: ["USA Client", "NYC Consulting", "Lead Generation"],
+      cardBg: "from-[#0f221c] via-[#0a1813] to-[#050d0a]",
+      accentColor: "text-emerald-400",
+      accentBorder: "group-hover:border-emerald-400/60",
+      badgeBg: "bg-emerald-500/15 text-emerald-300 border-emerald-500/30",
+      glow: "bg-emerald-500/20",
+      icon: Building2,
     },
     {
       id: "obys-agency",
@@ -55,31 +91,13 @@ export default function CaseStudiesSection() {
       tagline: "Awwwards-inspired creative digital agency experience featuring typography motion, kinetic transitions, brutalist design aesthetics, and interactive layouts.",
       metrics: "Awwwards-Style Motion",
       speed: "60 FPS Render",
-      tags: ["Creative Direction", "Kinetic Typography", "Awwwards Style", "Motion Design", "Interactive Art"],
+      tags: ["Creative Direction", "Kinetic Typography", "Motion Design"],
       cardBg: "from-[#1b1530] via-[#140e24] to-[#0c0817]",
       accentColor: "text-purple-300",
       accentBorder: "group-hover:border-purple-400/60",
       badgeBg: "bg-purple-500/15 text-purple-300 border-purple-500/30",
       glow: "bg-purple-500/25",
       icon: Layers,
-    },
-    {
-      id: "sid-port",
-      title: "Sid-Port — Creative Portfolio",
-      clientType: "Personal Creative Portfolio",
-      category: "Creative Studios",
-      liveUrl: "https://sid-port.vercel.app",
-      displayUrl: "sid-port.vercel.app",
-      tagline: "Siddharth Srivastava's official developer portfolio showcasing creative frontend experiments, modern web craft, and interactive 3D physics.",
-      metrics: "Direct Founder Craft",
-      speed: "Sub-Second Load",
-      tags: ["Portfolio", "Full-Stack", "Creative Frontend", "Sub-1s Speed", "Clean Minimalist"],
-      cardBg: "from-[#0e192e] via-[#0a1120] to-[#050912]",
-      accentColor: "text-sky-400",
-      accentBorder: "group-hover:border-sky-400/60",
-      badgeBg: "bg-sky-500/15 text-sky-300 border-sky-500/30",
-      glow: "bg-sky-500/25",
-      icon: Code2,
     },
     {
       id: "vision-talk",
@@ -91,7 +109,7 @@ export default function CaseStudiesSection() {
       tagline: "Next-generation real-time video conferencing web application. Instant meetings, crystal-clear HD video/audio streaming, in-call chat, and peer-to-peer screen sharing.",
       metrics: "Zero-Download HD Video",
       speed: "Ultra-Low Latency",
-      tags: ["WebRTC Video", "Real-Time App", "Peer-to-Peer", "Instant Meetings", "Screen Sharing"],
+      tags: ["WebRTC Video", "Real-Time App", "Screen Sharing"],
       cardBg: "from-[#0a232b] via-[#07181e] to-[#040c0f]",
       accentColor: "text-cyan-400",
       accentBorder: "group-hover:border-cyan-400/60",
@@ -109,7 +127,7 @@ export default function CaseStudiesSection() {
       tagline: "Modern B2B and retail commercial sales platform featuring categorized product catalogs, bulk inquiry workflows, and direct WhatsApp customer ordering.",
       metrics: "+180% Inquiries",
       speed: "Fast Mobile Catalog",
-      tags: ["E-Commerce", "Commercial Catalog", "WhatsApp Orders", "Fast Browsing", "Product Showcase"],
+      tags: ["E-Commerce", "Commercial Catalog", "WhatsApp Orders"],
       cardBg: "from-[#122615] via-[#0c1a0e] to-[#060e07]",
       accentColor: "text-emerald-400",
       accentBorder: "group-hover:border-emerald-400/60",
@@ -155,14 +173,14 @@ export default function CaseStudiesSection() {
               prefetch={true}
               className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-purple-400 hover:text-white transition-colors"
             >
-              <span>View All 5 Projects with Details</span>
+              <span>View All Live Client Projects</span>
               <ArrowUpRight className="w-4 h-4" />
             </Link>
           </div>
         </div>
 
-        {/* Filter Bar */}
-        <div className="flex items-center gap-2 overflow-x-auto pb-4 mb-8 no-scrollbar">
+        {/* Filter Bar - Mobile Friendly Wrap */}
+        <div className="flex flex-wrap items-center gap-2 pb-4 mb-6 sm:mb-8">
           {categories.map((cat) => (
             <button
               key={cat}
@@ -179,7 +197,7 @@ export default function CaseStudiesSection() {
         </div>
 
         {/* Projects Bento Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-8">
           <AnimatePresence mode="popLayout">
             {filteredProjects.map((proj, idx) => {
               const Icon = proj.icon;
@@ -191,23 +209,23 @@ export default function CaseStudiesSection() {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, scale: 0.95 }}
                   transition={{ duration: 0.35, delay: idx * 0.06 }}
-                  className={`group relative rounded-3xl p-6 sm:p-7 bg-gradient-to-br ${proj.cardBg} border border-slate-800/80 ${proj.accentBorder} shadow-xl hover:shadow-[0_20px_50px_rgba(0,0,0,0.6)] transition-all duration-300 flex flex-col justify-between overflow-hidden`}
+                  className={`group relative rounded-3xl p-5 sm:p-7 bg-gradient-to-br ${proj.cardBg} border border-slate-800/80 ${proj.accentBorder} shadow-xl hover:shadow-[0_20px_50px_rgba(0,0,0,0.6)] transition-all duration-300 flex flex-col justify-between overflow-hidden`}
                 >
                   {/* Ambient Glow */}
                   <div className={`absolute top-0 right-0 w-44 h-44 ${proj.glow} rounded-full blur-3xl pointer-events-none group-hover:scale-125 transition-transform duration-500`} />
 
                   <div className="relative z-10">
                     {/* Header: Icon & Category */}
-                    <div className="flex items-center justify-between gap-2 pb-4 border-b border-white/10">
-                      <div className="flex items-center gap-2">
-                        <div className="w-8 h-8 rounded-xl bg-white/10 flex items-center justify-center">
+                    <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-white/10">
+                      <div className="flex items-center gap-2 min-w-0">
+                        <div className="w-8 h-8 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
                           <Icon className={`w-4 h-4 ${proj.accentColor}`} />
                         </div>
-                        <span className="text-[11px] font-black uppercase tracking-wider text-slate-300">
+                        <span className="text-[11px] font-black uppercase tracking-wider text-slate-300 truncate">
                           {proj.clientType}
                         </span>
                       </div>
-                      <span className="text-[10px] font-bold text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-full border border-emerald-500/20">
+                      <span className="text-[10px] font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/20 shrink-0">
                         {proj.speed}
                       </span>
                     </div>

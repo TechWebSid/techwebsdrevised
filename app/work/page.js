@@ -3,14 +3,14 @@ import WorkClient from "@/components/WorkClient";
 export const metadata = {
   title: "Client Work & Live Projects Portfolio",
   description:
-    "Explore live websites and full-stack web applications built by TechWebSid & Siddharth Srivastava — including Astro Ashutosh, VisionTalk, Shree Shyam Sales, and Obys Agency.",
+    "Explore live client websites built by TechWebSid & Siddharth Srivastava — including Astro Ashutosh Divyadarshi, Amoke Luxe Spa (Miami, USA), and Chef Henry Rivera Consulting (NYC, USA).",
   alternates: {
     canonical: "https://techwebsid.in/work",
   },
   openGraph: {
     title: "Client Work & Live Projects | TechWebSid",
     description:
-      "Verified live client websites, e-commerce platforms, and real-time WebRTC apps engineered by TechWebSid.",
+      "Verified live client websites in India and the USA — Astro Ashutosh, Amoke Luxe Spa, Chef Henry Rivera Consulting, and more engineered by TechWebSid.",
     url: "https://techwebsid.in/work",
   },
 };
