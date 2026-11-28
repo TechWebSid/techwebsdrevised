@@ -130,7 +130,7 @@ export default function HeroSection() {
       title: "Chef Henry Rivera (USA)",
       badge: "New York, USA • Culinary & Restaurant Consulting",
       previewName: "Chef Henry Rivera Consulting",
-      previewSub: "NYC Culinary Consulting & Private Dining (chefhenryriveraconsulting.com)",
+      previewSub: "NYC Culinary Consulting & Private Dining (bychefriveraconsulting.com)",
       rating: "30+ Yrs NYC Experience • USA Client",
       headline: "Hands-On Kitchen Leadership, Restaurant Systems & Private Dining",
       ctaLabel: "Click To Test: Consulting Inquiry",
