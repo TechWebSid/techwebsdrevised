@@ -119,7 +119,7 @@ export default function RootLayout({ children }) {
           "UI/UX Design",
         ],
         sameAs: [
-          "https://linkedin.com/in/techwebsid",
+          "https://www.linkedin.com/in/techwebsid",
           "https://github.com/techwebsid",
           "https://twitter.com/techwebsid",
         ],
@@ -150,7 +150,7 @@ export default function RootLayout({ children }) {
           "@id": "https://techwebsid.in/#person",
         },
         sameAs: [
-          "https://linkedin.com/in/techwebsid",
+          "https://www.linkedin.com/in/techwebsid",
           "https://github.com/techwebsid",
           "https://twitter.com/techwebsid",
           "https://instagram.com/techwebsid",

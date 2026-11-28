@@ -120,6 +120,15 @@ export default function AboutClient() {
                 <MapPin className="w-4 h-4 text-purple-400" />
                 <span>India • Global Remote Delivery (US, UK, Europe & Worldwide)</span>
               </div>
+
+              <a
+                href="https://www.linkedin.com/in/techwebsid"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 hover:bg-purple-600/30 border border-white/15 text-xs font-bold text-white transition-colors"
+              >
+                <span>Connect on LinkedIn</span>
+              </a>
             </div>
 
             <div className="lg:col-span-7 space-y-5 text-slate-300 text-sm sm:text-base leading-relaxed">
