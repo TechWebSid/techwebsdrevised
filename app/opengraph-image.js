@@ -1,4 +1,6 @@
 import { ImageResponse } from "next/og";
+import fs from "node:fs";
+import path from "node:path";
 
 export const alt = "TechWebSid — Web Design & Full-Stack Development Studio";
 export const size = {
@@ -8,6 +10,9 @@ export const size = {
 export const contentType = "image/png";
 
 export default function OpenGraphImage() {
+  const logoBuffer = fs.readFileSync(path.join(process.cwd(), "public", "logo.png"));
+  const logoBase64 = `data:image/png;base64,${logoBuffer.toString("base64")}`;
+
   return new ImageResponse(
     (
       <div
@@ -31,24 +36,28 @@ export default function OpenGraphImage() {
             width: "100%",
           }}
         >
-          <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: "18px" }}>
             <div
               style={{
-                width: "52px",
-                height: "52px",
-                borderRadius: "14px",
-                background: "linear-gradient(135deg, #6938ef, #9333ea)",
+                width: "64px",
+                height: "64px",
+                borderRadius: "16px",
+                background: "#ffffff",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
-                fontSize: "24px",
-                fontWeight: 900,
-                color: "#ffffff",
+                padding: "6px",
               }}
             >
-              {"</>"}
+              <img
+                src={logoBase64}
+                alt="TechWebSid Logo"
+                width={52}
+                height={52}
+                style={{ objectFit: "contain" }}
+              />
             </div>
-            <div style={{ display: "flex", fontSize: "34px", fontWeight: 900 }}>
+            <div style={{ display: "flex", fontSize: "36px", fontWeight: 900 }}>
               <span>TechWeb</span>
               <span style={{ color: "#a78bfa" }}>Sid</span>
             </div>

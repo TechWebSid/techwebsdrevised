@@ -142,9 +142,9 @@ export default function RootLayout({ children }) {
         },
         logo: {
           "@type": "ImageObject",
-          url: "https://techwebsid.in/icon",
-          width: 512,
-          height: 512,
+          url: "https://techwebsid.in/logo.png",
+          width: 1024,
+          height: 1024,
         },
         founder: {
           "@id": "https://techwebsid.in/#person",

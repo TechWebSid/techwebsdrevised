@@ -61,13 +61,12 @@ export default function Navbar() {
               onTouchStart={() => router.prefetch("/")}
               className="flex items-center gap-2.5 group"
             >
-              <div className="relative w-8 h-8 rounded-xl bg-gradient-to-br from-[#6938ef] via-[#7c3aed] to-[#9333ea] flex items-center justify-center text-white shadow-md shadow-purple-600/30 group-hover:scale-105 transition-transform">
-                {/* TechWebSid Digital Web Code Mark (< / >) */}
-                <svg className="w-4 h-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                  <polyline points="16 18 22 12 16 6" />
-                  <polyline points="8 6 2 12 8 18" />
-                  <line x1="13.5" y1="4.5" x2="10.5" y2="19.5" />
-                </svg>
+              <div className="relative w-9 h-9 rounded-xl bg-white border border-slate-200/80 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform p-1">
+                <img
+                  src="/logo-transparent.png"
+                  alt="TechWebSid Logo"
+                  className="w-full h-full object-contain"
+                />
                 {/* Live Availability Beacon */}
                 <span className="absolute -top-0.5 -right-0.5 flex h-2.5 w-2.5">
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />

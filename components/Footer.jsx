@@ -132,8 +132,17 @@ export default function Footer() {
           
           {/* Col 1 & 2: Brand Info */}
           <div className="lg:col-span-2 space-y-3">
-            <Link href="/" prefetch={true} className="text-2xl font-black tracking-tight text-white">
-              TechWeb<span className="text-[#6938ef]">Sid</span>
+            <Link href="/" prefetch={true} className="inline-flex items-center gap-2.5 text-2xl font-black tracking-tight text-white">
+              <span className="w-8 h-8 rounded-xl bg-white flex items-center justify-center p-1 shadow-sm">
+                <img
+                  src="/logo-transparent.png"
+                  alt="TechWebSid Logo"
+                  className="w-full h-full object-contain"
+                />
+              </span>
+              <span>
+                TechWeb<span className="text-[#6938ef]">Sid</span>
+              </span>
             </Link>
             <p className="text-slate-400 text-sm leading-relaxed max-w-sm">
               High-performance websites and digital products crafted directly by Siddharth Srivastava in India. Partnering with ambitious businesses and founders worldwide.
