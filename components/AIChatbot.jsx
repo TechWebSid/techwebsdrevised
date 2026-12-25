@@ -5,7 +5,6 @@ import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   Bot,
-  Sparkles,
   X,
   Send,
   RotateCcw,
@@ -370,7 +369,7 @@ export default function AIChatbot() {
       <AnimatePresence>
         {!isOpen && showTeaser && (
           <motion.div
-            initial={{ opacity: 0, y: 15, scale: 0.9 }}
+            initial={false}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 10, scale: 0.9 }}
             transition={{ duration: 0.3 }}
@@ -378,7 +377,7 @@ export default function AIChatbot() {
           >
             <div className="flex items-start gap-2.5">
               <div className="w-8 h-8 rounded-xl bg-gradient-to-tr from-violet-600 to-indigo-500 flex items-center justify-center shrink-0 shadow-md shadow-violet-500/30">
-                <Sparkles className="w-4 h-4 text-white animate-pulse" />
+                <Bot className="w-4 h-4 text-white" />
               </div>
               <div className="flex-1 min-w-0">
                 <div className="flex items-center justify-between">
@@ -636,7 +635,7 @@ export default function AIChatbot() {
             {isOpen ? (
               <motion.div
                 key="close"
-                initial={{ rotate: -90, opacity: 0 }}
+                initial={false}
                 animate={{ rotate: 0, opacity: 1 }}
                 exit={{ rotate: 90, opacity: 0 }}
                 transition={{ duration: 0.2 }}
@@ -646,15 +645,13 @@ export default function AIChatbot() {
             ) : (
               <motion.div
                 key="bot"
-                initial={{ rotate: 90, opacity: 0 }}
+                initial={false}
                 animate={{ rotate: 0, opacity: 1 }}
                 exit={{ rotate: -90, opacity: 0 }}
                 transition={{ duration: 0.2 }}
                 className="relative flex items-center justify-center"
               >
                 <Bot className="w-6 h-6 text-purple-200" />
-                {/* Micro spark aura */}
-                <Sparkles className="w-3 h-3 text-amber-300 absolute -top-1.5 -right-1.5 animate-pulse" />
               </motion.div>
             )}
           </AnimatePresence>

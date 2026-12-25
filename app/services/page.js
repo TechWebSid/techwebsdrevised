@@ -1,17 +1,28 @@
 import ServicesClient from "@/components/ServicesClient";
 
 export const metadata = {
-  title: "Services — Next.js Development, UI/UX & Technical SEO",
+  title: "Services — Web, Software, 3D Motion & AI Ads",
   description:
-    "Explore TechWebSid services: bespoke Next.js & SaaS platforms, cinematic WebGL motion, conversion UI/UX systems, e-commerce catalogs, and Google technical SEO.",
+    "Explore TechWebSid services: custom Next.js websites, e-commerce, full-stack software, 3D motion videos, and creative 3D & AI video ads.",
   alternates: {
     canonical: "https://techwebsid.in/services",
   },
   openGraph: {
-    title: "Web Design & Full-Stack Engineering Services | TechWebSid",
+    title: "Services — Web, Software, 3D Motion & AI Ads | TechWebSid",
     description:
-      "Bespoke Next.js websites, e-commerce platforms, AI workflows, and Core Web Vitals speed optimization by TechWebSid.",
+      "Next.js websites, custom software, 3D motion videos, creative 3D commercials, and AI video ads by TechWebSid.",
     url: "https://techwebsid.in/services",
+    siteName: "TechWebSid",
+    locale: "en_US",
+    type: "website",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "TechWebSid Services" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Services — Web, Software, 3D Motion & AI Ads | TechWebSid",
+    description: "Next.js websites, custom software, 3D motion videos, and creative 3D & AI video ads.",
+    creator: "@techwebsid",
+    images: ["/twitter-image"],
   },
 };
 

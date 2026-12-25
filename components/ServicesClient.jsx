@@ -12,70 +12,73 @@ import {
   Check, 
   ArrowUpRight, 
   Layers, 
-  Sparkles,
 } from "lucide-react";
 
 export default function ServicesClient() {
   const serviceDetails = [
     {
       id: "01",
-      title: "Bespoke Next.js Platform & SaaS Engineering",
-      tagline: "Ultra-fast full-stack web applications engineered for scale and speed.",
-      desc: "We build custom web architectures on Next.js 16 with React Server Components, serverless functions, and relational databases. No bloated plugins or fragile third-party themes — pure, modular engineering built to handle millions of requests.",
+      href: "/services/website-development",
+      title: "Websites, Landing Pages & E-Commerce Stores",
+      tagline: "Ultra-fast Next.js websites built to rank on Google and turn visitors into inquiries.",
+      desc: "We design and build custom business websites, high-converting landing pages, and mobile-first online stores from scratch. No bloated themes or fragile page builders — clean engineering optimized for sub-second loading and technical SEO.",
       icon: Code2,
       deliverables: [
-        "Clean, typed Next.js App Router repository with modular structure",
-        "Sub-second TTFB & guaranteed 98+ PageSpeed scores",
-        "Edge API endpoints, webhooks, and secure authentication",
-        "Real-time database integration (PostgreSQL / Supabase / Redis)",
-        "Zero Layout Shift (CLS) and automated SEO schema markup",
+        "Custom responsive UI designed for phone, tablet, and desktop",
+        "Next.js App Router codebase with sub-second edge delivery",
+        "E-commerce catalog with Stripe, card, and UPI checkout flows",
+        "1-click WhatsApp, phone, and inquiry lead capture setup",
+        "Technical SEO metadata, sitemap, robots, and JSON-LD schema",
       ],
-      tags: ["Next.js 16", "TypeScript", "Tailwind CSS", "Serverless", "PostgreSQL"],
+      tags: ["Next.js", "E-Commerce", "Tailwind CSS", "Technical SEO", "Speed Optimization"],
     },
     {
       id: "02",
-      title: "Cinematic Motion & WebGL 3D Experiences",
-      tagline: "Immersive interaction design that captivates visitors and leaves competitors behind.",
-      desc: "Stand out in a world of boring templates. We create custom WebGL shaders, Three.js 3D environments, and silky 60fps micro-animations that turn casual page visits into memorable digital experiences.",
-      icon: Palette,
+      href: "/services/custom-software-development",
+      title: "Custom Software, SaaS Platforms & Web Apps",
+      tagline: "Full-stack software engineered around your exact business workflow.",
+      desc: "When off-the-shelf tools hold you back, TechWebSid builds custom web software, SaaS MVPs, booking portals, dashboards, real-time WebRTC apps, and OpenAI/Gemini AI automations with clean, documented source code.",
+      icon: Layers,
       deliverables: [
-        "Custom 3D model integration & Three.js canvas optimizations",
-        "Fluid Framer Motion micro-interactions & scroll-linked triggers",
-        "Hardware-accelerated CSS GPU rendering with zero jank",
-        "Custom SVG fluid gradients, glow filters, and interactive cursors",
-        "Full mobile touch responsiveness and fallback modes",
+        "System architecture, database schema, and API design",
+        "Full-stack Next.js / React / Node.js implementation",
+        "Authentication, role-based access, and secure API endpoints",
+        "Database integration (PostgreSQL / Supabase / Redis)",
+        "AI API pipelines, webhooks, WhatsApp & CRM automations",
       ],
-      tags: ["Three.js", "WebGL", "Framer Motion", "GSAP", "GPU Shaders"],
+      tags: ["Custom Software", "SaaS MVP", "PostgreSQL", "WebRTC", "AI API Pipelines"],
     },
     {
       id: "03",
-      title: "Conversion UI/UX Systems & Design Tokens",
-      tagline: "Pixel-perfect interfaces designed strictly to drive visitor revenue.",
-      desc: "Design is not just decoration; it is psychology and conversion architecture. We construct complete Figma design systems and reusable component libraries that give your product brand authority.",
-      icon: Layers,
+      href: "/services/3d-motion-videos",
+      title: "3D Motion Videos & Product Launch Films",
+      tagline: "Code-driven 3D animations and kinetic reels crafted for sharp modern brands.",
+      desc: "Stand out with bespoke 3D product animations, launch films, brand explainers, and vertical reels built using Blender, Three.js, WebGL, and Remotion — with custom lighting, camera pacing, and synced sound design.",
+      icon: Palette,
       deliverables: [
-        "Full Figma design tokens (Typography, Spacing, Color meshes)",
-        "High-fidelity interactive prototype with realistic user flows",
-        "Frictionless onboarding and checkout conversion funnels",
-        "Responsive cross-device layouts (Mobile, Tablet, Desktop, Ultrawide)",
-        "Design system documentation and asset handoff",
+        "Creative concept, script pacing, and storyboard direction",
+        "3D product modeling, lighting, materials, and camera choreography",
+        "Kinetic typography and motion-graphics sequences",
+        "Synced sound effects and audio pacing",
+        "Masters exported in 9:16 Reels/Shorts and 16:9 widescreen",
       ],
-      tags: ["Figma Systems", "Conversion UI", "Design Tokens", "Design Audit"],
+      tags: ["3D Motion Videos", "Blender", "Three.js", "Remotion", "WebGL"],
     },
     {
       id: "04",
-      title: "AI Workflows, Automations & Speed Tuning",
-      tagline: "Autonomous backend pipelines and extreme Core Web Vitals optimization.",
-      desc: "Eliminate manual operational drag and sluggish page loads. We integrate cutting-edge LLM API pipelines (OpenAI & Gemini), asynchronous webhooks, and comprehensive speed tuning that propels your site to #1 search rankings.",
+      href: "/services/ai-video-ads",
+      title: "Creative 3D Ads, AI Video Ads & Growth SEO",
+      tagline: "Scroll-stopping paid-social ad creatives and search visibility that drive leads.",
+      desc: "We produce creative 3D commercial ads (like our Monster Energy 3D concept ad) and AI video ad sets tailored for Instagram Reels, Meta, YouTube Shorts, and TikTok — paired with technical SEO so customers find you organically too.",
       icon: Rocket,
       deliverables: [
-        "OpenAI / Gemini API prompt engineering & asynchronous pipelines",
-        "Core Web Vitals audit & sub-second performance overhaul",
-        "Automated lead capture, email dispatch, and CRM sync",
-        "Static page prerendering (ISR/SSG) for instant navigation",
-        "Comprehensive SEO technical audit and structured data injection",
+        "Hook-first ad scripting designed to stop scrolling in 2 seconds",
+        "3D commercial visuals and AI-assisted cinematic ad scenes",
+        "Multi-hook A/B variations for Meta, YouTube, and TikTok testing",
+        "Captioned, sound-designed exports in 9:16, 4:5, and 16:9 formats",
+        "Comprehensive technical SEO audit and structured schema setup",
       ],
-      tags: ["AI API Pipelines", "Performance Audit", "Technical SEO", "Automations"],
+      tags: ["Creative 3D Ads", "AI Video Ads", "Reels & Shorts", "Meta Ads", "Technical SEO"],
     },
   ];
 
@@ -119,16 +122,16 @@ export default function ServicesClient() {
 
         <div className="max-w-5xl mx-auto px-6 sm:px-10 text-center relative z-10">
           <motion.div
-            initial={{ opacity: 0, y: -10 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border border-purple-200 text-[#6938ef] text-xs font-black uppercase tracking-widest mb-6 shadow-sm"
           >
-            <Sparkles className="w-3.5 h-3.5" /> Capabilities & Deliverables
+            Capabilities & Deliverables
           </motion.div>
 
           <motion.h1
-            initial={{ opacity: 0, y: 15 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-5xl sm:text-7xl lg:text-8xl font-black tracking-tight text-slate-950 leading-[1.04]"
@@ -138,12 +141,12 @@ export default function ServicesClient() {
           </motion.h1>
 
           <motion.p
-            initial={{ opacity: 0, y: 15 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mt-8 text-base sm:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed font-normal"
           >
-            We don&apos;t deliver generic designs or sluggish codebases. Every capability at TechWebSid is engineered from first principles for sub-second speeds and verified revenue conversions.
+            Websites, e-commerce stores, custom software, 3D motion videos, and creative 3D & AI ads — every capability at TechWebSid is built directly for speed, visual impact, and real conversions.
           </motion.p>
         </div>
       </section>
@@ -214,11 +217,11 @@ export default function ServicesClient() {
 
                     <div className="pt-2 flex justify-end">
                       <Link
-                        href="/contact"
+                        href={svc.href || "/contact"}
                         prefetch={true}
                         className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#111319] text-white hover:bg-[#6938ef] font-bold text-xs uppercase tracking-wider transition-all shadow-md active:scale-95"
                       >
-                        <span>Inquire for {svc.title.split(" ")[0]}</span>
+                        <span>Explore {svc.title.split(" ")[0]}</span>
                         <ArrowUpRight className="w-4 h-4" />
                       </Link>
                     </div>

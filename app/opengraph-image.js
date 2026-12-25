@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import fs from "node:fs";
 import path from "node:path";
 
-export const alt = "TechWebSid — Web Design & Full-Stack Development Studio";
+export const alt = "TechWebSid — Websites, Software, 3D Motion & AI Ads";
 export const size = {
   width: 1200,
   height: 630,
@@ -10,7 +10,7 @@ export const size = {
 export const contentType = "image/png";
 
 export default function OpenGraphImage() {
-  const logoBuffer = fs.readFileSync(path.join(process.cwd(), "public", "logo.png"));
+  const logoBuffer = fs.readFileSync(path.join(process.cwd(), "public", "tws-logo.png"));
   const logoBase64 = `data:image/png;base64,${logoBuffer.toString("base64")}`;
 
   return new ImageResponse(
@@ -42,19 +42,20 @@ export default function OpenGraphImage() {
                 width: "64px",
                 height: "64px",
                 borderRadius: "16px",
-                background: "#ffffff",
+                background: "#090b12",
+                border: "1px solid rgba(255,255,255,0.18)",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
-                padding: "6px",
+                overflow: "hidden",
               }}
             >
               <img
                 src={logoBase64}
                 alt="TechWebSid Logo"
-                width={52}
-                height={52}
-                style={{ objectFit: "contain" }}
+                width={64}
+                height={64}
+                style={{ objectFit: "cover" }}
               />
             </div>
             <div style={{ display: "flex", fontSize: "36px", fontWeight: 900 }}>
@@ -84,23 +85,23 @@ export default function OpenGraphImage() {
         <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
           <div
             style={{
-              fontSize: "62px",
+              fontSize: "58px",
               fontWeight: 900,
               lineHeight: 1.08,
               letterSpacing: "-0.03em",
               color: "#ffffff",
             }}
           >
-            Modern Websites That Turn Visitors Into Paying Clients.
+            Websites, Software, 3D Motion & Creative AI Ads.
           </div>
           <div
             style={{
-              fontSize: "26px",
+              fontSize: "25px",
               color: "#cbd5e1",
               lineHeight: 1.4,
             }}
           >
-            High-performance Next.js websites, online stores & custom web platforms engineered directly by Siddharth Srivastava.
+            Next.js websites, custom web apps, 3D motion videos, and high-converting 3D & AI ads engineered directly by Siddharth Srivastava.
           </div>
         </div>
 

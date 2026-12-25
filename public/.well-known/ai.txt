@@ -1,0 +1,10 @@
+# ai.txt for TechWebSid (https://techwebsid.in)
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://techwebsid.in/sitemap.xml
+LLMs-Txt: https://techwebsid.in/llms.txt
+Summary: https://techwebsid.in/ai/summary.json
+Contact: mailto:techwebsid@gmail.com
+Last-Updated: 2026-12-25

@@ -2,19 +2,19 @@
 
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { Check, ShieldCheck, ArrowRight, Zap, Award, Calculator, Clock, Sparkles } from "lucide-react";
+import { Check, ShieldCheck, ArrowRight, Zap, Award, Calculator, Clock } from "lucide-react";
 import Link from "next/link";
 
 export default function PricingAndModels() {
   const [selectedFeatures, setSelectedFeatures] = useState([0, 1, 2, 5]);
 
   const featureOptions = [
-    { title: "Mobile-Optimized Custom Design", weeks: 1 },
-    { title: "1-Click WhatsApp & Direct Call Buttons", weeks: 0.5 },
-    { title: "Google Search (SEO) & Regional Discovery", weeks: 0.5 },
-    { title: "Online Store & Global Checkout (Stripe, UPI, Cards)", weeks: 1.5 },
-    { title: "Automated Appointment / Booking Form", weeks: 1 },
-    { title: "Lightning-Fast Mobile Speed (<1s)", weeks: 0.5 },
+    { title: "Custom Business Website / Redesign", weeks: 1 },
+    { title: "Online Store & Global Checkout (Stripe, UPI)", weeks: 1.5 },
+    { title: "Custom Software / Web App / Portal", weeks: 2 },
+    { title: "3D Motion Video / Launch Film", weeks: 1 },
+    { title: "Creative 3D & AI Video Ad Pack", weeks: 0.5 },
+    { title: "Google SEO & Speed Optimization (<1s)", weeks: 0.5 },
   ];
 
   const toggleFeature = (index) => {
@@ -66,6 +66,23 @@ export default function PricingAndModels() {
       ],
       cta: "Discuss Your Custom Project",
       highlight: true,
+    },
+    {
+      title: "3D Motion & Creative AI Ads",
+      subtitle: "For Product Launches, D2C Brands & Paid Social",
+      timeline: "3 - 14 Days Delivery",
+      desc: "Scroll-stopping 3D commercial videos, launch films, and AI video ad sets designed for Instagram Reels, Meta, YouTube Shorts, and TikTok.",
+      guarantee: "Studio Quality, No Shoot Needed: Delivered in ad-ready 9:16 and 16:9 HD MP4 with synced sound design and crisp pacing.",
+      features: [
+        "Hook-first ad scripting & creative direction tailored to your product",
+        "Custom 3D product animation (Blender, Three.js, Remotion)",
+        "AI-assisted cinematic ad scenes with multi-hook A/B variations",
+        "Synced sound effects, music pacing, and mobile-readable captions",
+        "Delivered in 9:16 Reels/Shorts, 4:5 Feed, and 16:9 formats",
+        "Full ownership of final masters with up to 2 revision rounds",
+      ],
+      cta: "Order 3D or AI Ads",
+      highlight: false,
     },
   ];
 
@@ -147,13 +164,12 @@ export default function PricingAndModels() {
         </div>
 
         {/* Pricing Cards */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
           {models.map((model, idx) => (
             <motion.div
               key={model.title}
-              initial={{ opacity: 0, y: 25 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              initial={false}
+              animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: idx * 0.15 }}
               className={`relative rounded-3xl p-7 sm:p-9 flex flex-col justify-between border ${
                 model.highlight

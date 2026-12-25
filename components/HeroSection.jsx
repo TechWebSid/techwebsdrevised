@@ -5,7 +5,6 @@ import Link from "next/link";
 import { motion, useMotionValue, useSpring, useTransform, AnimatePresence } from "framer-motion";
 import { 
   ArrowUpRight, 
-  Sparkles, 
   CheckCircle2, 
   MessageCircle,
   Smartphone,
@@ -114,7 +113,7 @@ export default function HeroSection() {
       rating: "5.0 ★ (Miami, Florida • USA Client)",
       headline: "Luxury Mobile Massage, Couples Escapes & Private Yacht Wellness",
       ctaLabel: "Click To Test: Concierge Booking",
-      notificationMsg: "✨ USA Booking Alert: 'Amoke Luxe Spa: New Floating Couples Yacht Experience inquiry in Miami!'",
+      notificationMsg: "USA Booking Alert: 'Amoke Luxe Spa: New Floating Couples Yacht Experience inquiry in Miami!'",
       impactStat: "USA Luxury Brand",
       impactDesc: "High-converting luxury concierge experience built for mobile & desktop bookings",
       features: [
@@ -190,7 +189,7 @@ export default function HeroSection() {
 
         {/* Live Founder Status Pill */}
         <motion.div
-          initial={{ opacity: 0, y: -12 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4 }}
           className="inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-white/95 backdrop-blur-xl border border-purple-200/90 shadow-[0_4px_20px_rgba(105,56,239,0.08)] mb-6 hover:border-purple-400 transition-colors"
@@ -206,7 +205,7 @@ export default function HeroSection() {
 
         {/* Display Headline: Guaranteed No Letter Cutoff + Hand-Drawn Curved Swoosh Underline */}
         <motion.div
-          initial={{ opacity: 0, y: 15 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.1 }}
           className="text-center max-w-4xl"
@@ -261,17 +260,17 @@ export default function HeroSection() {
 
         {/* Subtitle: Direct, Plain, Understandable by Any Business Owner */}
         <motion.p
-          initial={{ opacity: 0, y: 15 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.2 }}
           className="mt-5 text-center text-base sm:text-xl text-slate-600 max-w-3xl font-medium leading-relaxed"
         >
-          Whether you need a clean website for your local business, an online shop to sell products, or a custom redesign for your company — at TechWebSid, I build fast, stunning websites that look incredible on phones, rank on Google, and bring you real inquiries.
+          From fast business websites, e-commerce stores, and custom software to 3D motion videos, creative 3D commercials, and AI video ads — at TechWebSid, I build everything you need to stand out, rank on Google, and win real clients.
         </motion.p>
 
         {/* Primary Action Buttons */}
         <motion.div
-          initial={{ opacity: 0, y: 15 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.3 }}
           className="mt-8 sm:mt-10 flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto"
@@ -302,7 +301,7 @@ export default function HeroSection() {
 
         {/* 4 Trust Guarantee Badges with Hover Glow */}
         <motion.div
-          initial={{ opacity: 0, y: 10 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.35 }}
           className="mt-6 flex flex-wrap justify-center items-center gap-x-6 gap-y-2.5 text-xs font-bold text-slate-600"
@@ -329,7 +328,7 @@ export default function HeroSection() {
         {/* 4. INTERACTIVE 3D BENTO WEBSITE TRANSFORMATION SHOWCASE    */}
         {/* ========================================================= */}
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.4 }}
           className="mt-12 sm:mt-16 w-full max-w-4xl"
@@ -360,7 +359,7 @@ export default function HeroSection() {
               <div className="grid grid-cols-1 sm:grid-cols-3 lg:flex items-center gap-1.5 p-1.5 bg-[#181a2b] rounded-2xl border border-slate-800 w-full lg:w-auto">
                 {[
                   { id: "local", label: "Astro Ashutosh", icon: Building2 },
-                  { id: "spa", label: "Amoke Luxe Spa (USA)", icon: Sparkles },
+                  { id: "spa", label: "Amoke Luxe Spa (USA)", icon: Zap },
                   { id: "chef", label: "Chef Henry Rivera (USA)", icon: Star },
                 ].map((tab) => {
                   const Icon = tab.icon;
@@ -433,7 +432,7 @@ export default function HeroSection() {
                       className="absolute inset-3 z-30 p-4 rounded-xl bg-[#0e101c]/98 border border-purple-500/80 flex flex-col justify-center items-center text-center shadow-2xl backdrop-blur-xl"
                     >
                       <Gauge className="w-8 h-8 text-emerald-400 animate-spin" />
-                      <h5 className="text-sm font-black text-white mt-2">Running Real-Time Speed Audit...</h5>
+                      <p className="text-sm font-black text-white mt-2">Running Real-Time Speed Audit...</p>
                       <div className="w-full bg-slate-800 rounded-full h-2 mt-3 overflow-hidden">
                         <div 
                           className="bg-gradient-to-r from-purple-500 to-emerald-400 h-full transition-all duration-150"
@@ -463,9 +462,9 @@ export default function HeroSection() {
                       <span className="text-[10px] font-black uppercase tracking-wider text-purple-400 block">
                         Live Preview Simulation
                       </span>
-                      <h4 className="text-base sm:text-lg font-black text-white mt-0.5">
+                      <p className="text-base sm:text-lg font-black text-white mt-0.5">
                         {currentShowcase.previewName}
-                      </h4>
+                      </p>
                     </div>
                     {/* Live Speed Trigger Pill */}
                     <button
@@ -486,9 +485,9 @@ export default function HeroSection() {
                     <span className="text-[11px] font-bold text-amber-300 block mb-1">
                       {currentShowcase.rating}
                     </span>
-                    <h5 className="text-sm font-bold text-white leading-snug">
+                    <p className="text-sm font-bold text-white leading-snug">
                       "{currentShowcase.headline}"
-                    </h5>
+                    </p>
                   </div>
                 </div>
 
@@ -561,7 +560,7 @@ export default function HeroSection() {
 
         {/* Scroll Indicator */}
         <motion.div
-          initial={{ opacity: 0 }}
+          initial={false}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.5, delay: 0.55 }}
           className="mt-12 flex flex-col items-center gap-2"

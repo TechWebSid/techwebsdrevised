@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
-import { ArrowUp, Mail, Clock, Sparkles, MessageCircle } from "lucide-react";
+import { ArrowUp, Mail, Clock, MessageCircle } from "lucide-react";
 
 export default function Footer() {
   const [currentTime, setCurrentTime] = useState("");
@@ -34,15 +34,15 @@ export default function Footer() {
     { label: "About Siddharth", href: "/about" },
     { label: "Services", href: "/services" },
     { label: "Client Work", href: "/work" },
+    { label: "Insights / Blog", href: "/blog" },
     { label: "Get Free Quote", href: "/contact" },
   ];
 
   const capabilities = [
-    "Modern Business Websites",
-    "Online Stores & E-Commerce",
-    "Website Speed & Redesign",
-    "1-Click WhatsApp & Call Setup",
-    "Google Maps & Local SEO",
+    { label: "Websites & E-Commerce", href: "/services/website-development" },
+    { label: "Custom Software & Web Apps", href: "/services/custom-software-development" },
+    { label: "3D Motion Videos", href: "/services/3d-motion-videos" },
+    { label: "Creative 3D & AI Ads", href: "/services/ai-video-ads" },
   ];
 
   const socials = [
@@ -133,11 +133,13 @@ export default function Footer() {
           {/* Col 1 & 2: Brand Info */}
           <div className="lg:col-span-2 space-y-3">
             <Link href="/" prefetch={true} className="inline-flex items-center gap-2.5 text-2xl font-black tracking-tight text-white">
-              <span className="w-8 h-8 rounded-xl bg-white flex items-center justify-center p-1 shadow-sm">
+              <span className="w-8 h-8 rounded-xl bg-[#090b12] border border-white/15 flex items-center justify-center overflow-hidden shadow-sm">
                 <img
-                  src="/logo-transparent.png"
+                  src="/tws-logo.png"
                   alt="TechWebSid Logo"
-                  className="w-full h-full object-contain"
+                  width={32}
+                  height={32}
+                  className="w-full h-full object-cover"
                 />
               </span>
               <span>
@@ -170,9 +172,11 @@ export default function Footer() {
           <div className="space-y-3">
             <div className="text-xs font-bold uppercase tracking-wider text-purple-400">What We Build</div>
             <ul className="space-y-2 text-slate-400 text-xs sm:text-sm">
-              {capabilities.map((c, i) => (
-                <li key={i} className="hover:text-white transition-colors">
-                  {c}
+              {capabilities.map((c) => (
+                <li key={c.href}>
+                  <Link href={c.href} prefetch={true} className="hover:text-white transition-colors">
+                    {c.label}
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -217,8 +221,9 @@ export default function Footer() {
             © {new Date().getFullYear()} TechWebSid. Built with care in India • Serving Global Clients.
           </div>
           <div className="flex items-center gap-6">
-            <span>Loads in &lt;1s on Phones</span>
-            <span>100% Direct Founder Collaboration</span>
+            <Link href="/privacy" className="hover:text-slate-300 transition-colors">Privacy</Link>
+            <Link href="/terms" className="hover:text-slate-300 transition-colors">Terms</Link>
+            <Link href="/feed.xml" className="hover:text-slate-300 transition-colors">RSS</Link>
           </div>
         </div>
 

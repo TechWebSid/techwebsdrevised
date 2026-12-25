@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ChevronDown, HelpCircle, MessageCircle, Sparkles } from "lucide-react";
+import { ChevronDown, HelpCircle, MessageCircle } from "lucide-react";
 import Link from "next/link";
 
 export default function FaqSection() {
@@ -12,6 +12,16 @@ export default function FaqSection() {
   const categories = ["All", "Getting Started", "Pricing & Ownership", "Timeline & Process"];
 
   const faqs = [
+    {
+      category: "Getting Started",
+      q: "What services does TechWebSid offer besides websites?",
+      a: "Beyond business websites and e-commerce stores, TechWebSid builds custom software and web apps (SaaS MVPs, portals, dashboards, WebRTC apps), 3D motion videos and product launch films, and creative 3D commercial ads and AI video ads for Instagram Reels, Meta, YouTube Shorts, and TikTok.",
+    },
+    {
+      category: "Timeline & Process",
+      q: "Do I need to ship a product or hire a film crew for 3D or AI ads?",
+      a: "No. Using 3D CGI, motion design, and AI-assisted visual pipelines, we produce commercial-quality 3D and AI video ads remotely from your product photos, brand assets, or brief. Most ad packs deliver in 3 to 10 days in ready-to-run 9:16 and 16:9 formats.",
+    },
     {
       category: "Getting Started",
       q: "Do you work with international clients outside India?",
@@ -153,7 +163,7 @@ export default function FaqSection() {
         {/* Bottom Direct Touchpoint */}
         <div className="mt-10 text-center p-6 rounded-3xl bg-purple-50/90 border border-purple-200/80 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-center sm:text-left">
-            <h4 className="text-base font-black text-slate-900">Have a specific question about your business website?</h4>
+            <h3 className="text-base font-black text-slate-900">Have a specific question about your business website?</h3>
             <p className="text-xs sm:text-sm text-slate-600 mt-0.5">Siddharth responds directly within a few hours on WhatsApp.</p>
           </div>
           <a

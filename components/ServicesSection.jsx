@@ -6,9 +6,8 @@ import { motion, AnimatePresence } from "framer-motion";
 import { 
   ArrowUpRight, 
   Building2, 
-  ShoppingBag, 
-  RefreshCw, 
-  Sparkles, 
+  Code2,
+  Film,
   CheckCircle2, 
   PhoneCall, 
   Calendar,
@@ -145,40 +144,41 @@ function BentoServiceCard({ svc }) {
           )}
 
           {svc.id === "{02}" && (
-            <div className="mt-4 p-3 rounded-2xl bg-purple-50/60 border border-purple-200/80 flex items-center justify-between gap-3 text-xs">
-              <div className="flex items-center gap-2 font-bold text-purple-900">
-                <CreditCard className="w-3.5 h-3.5 text-purple-600" />
-                <span>Global Cards • Stripe • Apple Pay • UPI</span>
+            <div className="mt-4 p-3 rounded-2xl bg-sky-50/70 border border-sky-200/80 flex items-center justify-between gap-3 text-xs">
+              <div className="flex items-center gap-2 font-bold text-sky-950">
+                <Gauge className="w-3.5 h-3.5 text-sky-600" />
+                <span>Next.js • React • PostgreSQL • WebRTC • AI APIs</span>
               </div>
-              <span className="px-2.5 py-0.5 rounded-full bg-white text-emerald-700 font-black border border-emerald-200 text-[11px]">
-                0.3s Checkout
+              <span className="px-2.5 py-0.5 rounded-full bg-white text-sky-700 font-black border border-sky-200 text-[11px]">
+                Full-Stack
               </span>
             </div>
           )}
 
           {svc.id === "{03}" && (
-            <div className="mt-4 p-3 rounded-2xl bg-sky-50/70 border border-sky-200/80 flex items-center justify-between gap-3 text-xs">
-              <div className="flex items-center gap-2 font-bold text-sky-950">
-                <Gauge className="w-3.5 h-3.5 text-sky-600" />
-                <span>Speed Boost: 4.8s (Old Site) ➔ 0.68s (TechWebSid)</span>
+            <div className="mt-4 p-3 rounded-2xl bg-purple-50/60 border border-purple-200/80 flex items-center justify-between gap-3 text-xs">
+              <div className="flex items-center gap-2 font-bold text-purple-900">
+                <Film className="w-3.5 h-3.5 text-purple-600" />
+                <span>3D Product Reveals • Launch Films • Kinetic Reels</span>
               </div>
-              <span className="text-[11px] font-black text-sky-700 bg-white px-2 py-0.5 rounded-md border border-sky-200">
-                99/100 Mobile
+              <span className="text-[11px] font-black text-purple-700 bg-white px-2 py-0.5 rounded-md border border-purple-200">
+                60 FPS HD
               </span>
             </div>
           )}
 
           {svc.id === "{04}" && (
-            <div className="mt-4 p-3 rounded-2xl bg-indigo-50/60 border border-indigo-200/80 flex items-center justify-between gap-3 text-xs">
-              <div className="flex items-center gap-2 font-bold text-indigo-950">
-                <Calendar className="w-3.5 h-3.5 text-indigo-600" />
-                <span>Automated Booking Sync:</span>
+            <div className="mt-4 p-3 rounded-2xl bg-emerald-50/70 border border-emerald-200/80 flex items-center justify-between gap-3 text-xs">
+              <div className="flex items-center gap-2 font-bold text-emerald-950">
+                <Zap className="w-3.5 h-3.5 text-emerald-600" />
+                <span>Instagram Reels • Meta • YouTube Shorts • TikTok</span>
               </div>
-              <div className="flex items-center gap-1.5 text-[11px]">
-                <span className="px-2 py-0.5 rounded-md bg-white border border-indigo-200 text-indigo-800 font-bold">10:00 AM</span>
-                <span className="px-2 py-0.5 rounded-md bg-indigo-600 text-white font-bold">2:30 PM</span>
-                <span className="px-2 py-0.5 rounded-md bg-white border border-indigo-200 text-indigo-800 font-bold">5:00 PM</span>
-              </div>
+              <a
+                href="#work"
+                className="px-2.5 py-0.5 rounded-md bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-[11px] transition-colors"
+              >
+                Watch Monster Ad
+              </a>
             </div>
           )}
 
@@ -198,11 +198,11 @@ function BentoServiceCard({ svc }) {
         {/* Action Link Button */}
         <div className="lg:col-span-3 flex lg:justify-end items-center h-full">
           <Link
-            href="/contact"
+            href={svc.href || "/contact"}
             prefetch={true}
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-slate-100 text-slate-900 group-hover:bg-[#111319] group-hover:text-white font-bold text-xs uppercase tracking-wider transition-all shadow-sm"
           >
-            <span>Get Free Estimate</span>
+            <span>Explore Service</span>
             <ArrowUpRight className="w-4 h-4 text-purple-600 group-hover:text-white transition-colors" />
           </Link>
         </div>
@@ -216,55 +216,59 @@ export default function ServicesSection() {
   const services = [
     {
       id: "{01}",
-      category: "Local & Professional",
-      title: "High-Trust Websites That Bring Direct Inquiries & Clients",
+      href: "/services/website-development",
+      category: "Websites & E-Commerce",
+      title: "High-Speed Websites & Online Stores That Win Clients",
       description:
-        "Designed to make your business look credible, established, and premium. Comes with 1-click WhatsApp/chat buttons, direct inquiry triggers, client reviews, and global/regional Google SEO so target customers discover you first.",
+        "Custom Next.js business websites, landing pages, redesigns, and mobile-first online stores. Ships with technical Google SEO, 1-click WhatsApp/chat triggers, fast checkout, and full code ownership.",
       icon: Building2,
-      tags: ["Target Google SEO", "1-Click Direct Chat", "Mobile Optimized", "Client Proof", "Clean Modern Layout"],
-      topTicker: ["Google Search SEO", "Direct Client Leads", "Mobile First", "Consulting Websites", "High-Converting Portals", "Professional Brands"],
-      bottomTicker: ["Instant Inquiries", "100% Satisfaction", "Loads Under 1s", "Customer Trust Proof", "Clean Modern Layout", "No Monthly Fees"],
+      tags: ["Next.js Websites", "E-Commerce", "Technical SEO", "Redesign & Speed", "1-Click WhatsApp"],
+      topTicker: ["Google Search SEO", "Business Websites", "E-Commerce Stores", "Mobile First", "Landing Pages", "Speed Redesign"],
+      bottomTicker: ["Instant Inquiries", "Loads Under 1s", "Stripe & UPI Checkout", "Customer Trust Proof", "Clean Modern UI", "100% Ownership"],
       iconGradient: "from-indigo-600 to-purple-600",
-      bestFor: "Startups, Consultancies, Professional Practices, Agencies & Local Services",
+      bestFor: "Startups, Local Businesses, Luxury Brands & E-Commerce Stores",
     },
     {
       id: "{02}",
-      category: "E-Commerce & Retail",
-      title: "Fast Online Stores That Turn Browsers Into Paying Customers",
+      href: "/services/custom-software-development",
+      category: "Custom Software",
+      title: "Custom Software, SaaS Platforms & Real-Time Web Apps",
       description:
-        "Clean, mobile-first shopping experience with frictionless checkout. Supports international debit/credit cards (Stripe), Apple Pay, instant UPI, and global payment gateways with automated order notifications.",
-      icon: ShoppingBag,
-      tags: ["Global & UPI Checkout", "Product Catalog", "Instant Order Alerts", "Mobile Shopping", "Fast Search"],
-      topTicker: ["Global Card Checkout", "Fast Product Search", "Zero Checkout Friction", "Automated Order Alerts", "Mobile Shopping", "Discount Codes"],
-      bottomTicker: ["Higher Order Conversion", "Smooth Mobile Cart", "Secure Transactions", "Easy Catalog Updates", "Order Tracking", "No Monthly Commission"],
-      iconGradient: "from-purple-600 to-fuchsia-600",
-      bestFor: "Clothing Brands, Retail Shops, Digital Products & E-Commerce Brands",
+        "Full-stack software engineered around your business workflow — SaaS MVPs, booking portals, CRM dashboards, inventory systems, real-time WebRTC video apps, and OpenAI/Gemini AI automations.",
+      icon: Code2,
+      tags: ["Custom Software", "SaaS MVPs", "Booking Portals", "AI Automations", "PostgreSQL / APIs"],
+      topTicker: ["Full-Stack Web Apps", "SaaS Platforms", "Booking Systems", "Client Portals", "Internal Dashboards", "REST & Edge APIs"],
+      bottomTicker: ["PostgreSQL & Supabase", "OpenAI & Gemini APIs", "WebRTC Real-Time", "Automated Workflows", "Secure Auth", "Clean Source Code"],
+      iconGradient: "from-sky-600 to-indigo-600",
+      bestFor: "Founders, Growing Teams, Agencies & Operations-Heavy Businesses",
     },
     {
       id: "{03}",
-      category: "Redesign & Speed",
-      title: "Modern Facelift for Slow, Outdated, or Broken Websites",
+      href: "/services/3d-motion-videos",
+      category: "3D Motion Videos",
+      title: "Cinematic 3D Motion Videos & Product Launch Films",
       description:
-        "If your current website looks 10 years old or takes 4+ seconds to load on a phone, visitors leave before even reading your phone number. We transform your site into a fast, modern masterpiece with zero downtime.",
-      icon: RefreshCw,
-      tags: ["Loads Under 1 Second", "Modern Fresh Look", "Mobile Friendly", "Higher Google Ranking", "Zero Downtime"],
-      topTicker: ["Sub-1s Loading Speed", "Modern Visual Refresh", "Flawless on iPhones & Android", "No Downtime Migration", "Better Google Ranking"],
-      bottomTicker: ["Lower Bounce Rate", "More Inquiries", "Clean Modern Typography", "Retain Existing Content", "Instant Speed Boost", "Free Speed Audit"],
-      iconGradient: "from-sky-600 to-indigo-600",
-      bestFor: "Any Business With An Outdated, Clunky or Sluggish Existing Site",
+        "Code-driven 3D animations, product reveal films, explainer videos, and kinetic brand reels crafted with Blender, Three.js, WebGL, and Remotion — sharp 60fps visuals with synced sound design.",
+      icon: Film,
+      tags: ["3D Motion Videos", "Product Films", "Blender CGI", "Remotion", "9:16 & 16:9"],
+      topTicker: ["3D Product Animation", "Launch Films", "Kinetic Typography", "Explainer Videos", "Three.js & WebGL", "Blender CGI"],
+      bottomTicker: ["60 FPS Crisp Renders", "Synced Sound Design", "Brand Story Reels", "Custom Camera Moves", "Zero Stock Templates", "MP4 Ready"],
+      iconGradient: "from-purple-600 to-fuchsia-600",
+      bestFor: "SaaS Launches, Consumer Products, Tech Brands & Creators",
     },
     {
       id: "{04}",
-      category: "Custom Systems",
-      title: "Custom Booking Systems, Portals & Business Automation",
+      href: "/services/ai-video-ads",
+      category: "Creative 3D & AI Ads",
+      title: "Scroll-Stopping Creative 3D Ads & AI Video Ads",
       description:
-        "Stop answering the same manual questions and booking calls by hand. We build automated appointment schedulers, lead inquiry routing, and custom customer portals to save you hours every week.",
-      icon: Calendar,
-      tags: ["Automated Bookings", "WhatsApp Notifications", "Customer Dashboards", "Lead Forms", "Custom Workflows"],
-      topTicker: ["Automated Appointment Booking", "Calendar Synchronization", "Instant WhatsApp Alerts", "Zero Manual Paperwork", "Lead Tracking"],
-      bottomTicker: ["Customer Dashboards", "Save 10+ Hours Weekly", "Custom Inquiry Forms", "Instant Lead Notifications", "Reliable Uptime", "Secure Data"],
-      iconGradient: "from-violet-700 to-purple-900",
-      bestFor: "Consultants, Service Companies, Agencies & Growing Brands",
+        "Performance-focused 3D commercial ads and AI video ad sets for Instagram Reels, Meta, YouTube Shorts, and TikTok. Built with multiple hooks, bold pacing, and sound design to drive lower ad costs and higher conversions.",
+      icon: Zap,
+      tags: ["Creative 3D Ads", "AI Video Ads", "Meta & Reels", "YouTube Shorts", "Multi-Hook Packs"],
+      topTicker: ["Creative 3D Ads", "AI Video Ads", "Instagram Reels", "YouTube Shorts", "Meta Ad Creatives", "TikTok Ads"],
+      bottomTicker: ["Hook-First Scripts", "No Shoot Required", "A/B Test Variations", "Captioned Exports", "Fast 3–10d Turnaround", "Commercial Quality"],
+      iconGradient: "from-emerald-600 to-teal-600",
+      bestFor: "D2C Brands, E-Commerce, Paid Social Campaigns & Product Drops",
     },
   ];
 
@@ -283,8 +287,8 @@ export default function ServicesSection() {
               Services Tailored For Your Growth
             </span>
             <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-slate-950 leading-[1.1]">
-              Websites Built To Solve Real Problems &{" "}
-              <span className="text-[#6938ef]">Win More Clients.</span>
+              Websites, Software, 3D Motion &{" "}
+              <span className="text-[#6938ef]">Creative AI Ads.</span>
             </h2>
           </div>
           <div className="max-w-md">

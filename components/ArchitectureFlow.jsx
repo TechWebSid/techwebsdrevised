@@ -5,7 +5,6 @@ import { motion } from "framer-motion";
 import { 
   Zap, 
   Smartphone, 
-  Sparkles, 
   TrendingUp, 
   AlertCircle, 
   Search,
@@ -190,9 +189,9 @@ export default function ArchitectureFlow() {
                         <div className={`w-9 h-9 rounded-xl ${pillar.bg} ${pillar.color} flex items-center justify-center shadow-sm`}>
                           <Icon className="w-4 h-4" />
                         </div>
-                        <h4 className="font-extrabold text-base text-slate-950 tracking-tight">
+                        <h3 className="font-extrabold text-base text-slate-950 tracking-tight">
                           {pillar.title}
-                        </h4>
+                        </h3>
                       </div>
                       {isSelected && <span className="w-2 h-2 rounded-full bg-purple-600 animate-ping" />}
                     </div>
@@ -215,7 +214,7 @@ export default function ArchitectureFlow() {
                 
                 <div className="relative px-7 py-7 rounded-3xl bg-[#111319] text-white border border-purple-500/50 shadow-2xl flex flex-col items-center text-center group-hover:scale-105 transition-transform">
                   <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-[#6938ef] to-purple-400 flex items-center justify-center text-white mb-3 shadow-lg shadow-purple-500/30">
-                    <Sparkles className="w-6 h-6 stroke-[2.5]" />
+                    <Zap className="w-6 h-6 stroke-[2.5]" />
                   </div>
                   
                   <span className="text-[10px] font-black uppercase tracking-widest text-purple-400 mb-0.5">
@@ -256,9 +255,9 @@ export default function ArchitectureFlow() {
                         <div className={`w-9 h-9 rounded-xl ${pillar.bg} ${pillar.color} flex items-center justify-center shadow-sm`}>
                           <Icon className="w-4 h-4" />
                         </div>
-                        <h4 className="font-extrabold text-base text-slate-950 tracking-tight">
+                        <h3 className="font-extrabold text-base text-slate-950 tracking-tight">
                           {pillar.title}
-                        </h4>
+                        </h3>
                       </div>
                       {isSelected && <span className="w-2 h-2 rounded-full bg-purple-600 animate-ping" />}
                     </div>

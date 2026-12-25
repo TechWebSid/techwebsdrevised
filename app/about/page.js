@@ -1,17 +1,28 @@
 import AboutClient from "@/components/AboutClient";
 
 export const metadata = {
-  title: "About Siddharth Srivastava — Founder of TechWebSid",
+  title: "About Siddharth Srivastava",
   description:
-    "Meet Siddharth Srivastava, founder and principal engineer of TechWebSid in India. Direct founder-led Next.js engineering, sub-second Core Web Vitals, and 100% IP ownership.",
+    "Meet Siddharth Srivastava, founder of TechWebSid in Lucknow, India. Direct full-stack websites, custom software, 3D motion videos, and creative AI ads.",
   alternates: {
     canonical: "https://techwebsid.in/about",
   },
   openGraph: {
     title: "About Siddharth Srivastava | TechWebSid",
     description:
-      "Meet Siddharth Srivastava, founder and principal engineer of TechWebSid. Zero agency fluff — direct full-stack Next.js engineering for global clients.",
+      "Meet Siddharth Srivastava, founder of TechWebSid — direct Next.js websites, custom software, 3D motion videos, and creative 3D & AI ads.",
     url: "https://techwebsid.in/about",
+    siteName: "TechWebSid",
+    locale: "en_US",
+    type: "website",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "About Siddharth Srivastava | TechWebSid" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About Siddharth Srivastava | TechWebSid",
+    description: "Meet Siddharth Srivastava, founder of TechWebSid in Lucknow, India.",
+    creator: "@techwebsid",
+    images: ["/twitter-image"],
   },
 };
 

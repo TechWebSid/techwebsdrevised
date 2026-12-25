@@ -3,20 +3,31 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ContactSection from "@/components/ContactSection";
 import FaqSection from "@/components/FaqSection";
-import { Sparkles, CheckCircle2 } from "lucide-react";
+import { CheckCircle2 } from "lucide-react";
 
 export const metadata = {
-  title: "Contact TechWebSid — Get a Free Website Quote",
+  title: "Contact & Free Project Quote",
   description:
-    "Contact Siddharth Srivastava at TechWebSid for a free website estimate, technical consultation, or redesign quote. Direct WhatsApp and email response within 12 hours.",
+    "Contact Siddharth Srivastava at TechWebSid for a free quote on websites, custom software, 3D motion videos, or creative 3D & AI ads.",
   alternates: {
     canonical: "https://techwebsid.in/contact",
   },
   openGraph: {
-    title: "Contact TechWebSid | Direct Founder Consultation",
+    title: "Contact & Free Project Quote | TechWebSid",
     description:
-      "Get a detailed architectural response and free website quote from Siddharth Srivastava at TechWebSid within 12 hours.",
+      "Direct founder consultation for websites, custom software, 3D motion videos, and creative 3D & AI ads.",
     url: "https://techwebsid.in/contact",
+    siteName: "TechWebSid",
+    locale: "en_US",
+    type: "website",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Contact TechWebSid" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact & Free Project Quote | TechWebSid",
+    description: "Get a direct quote for websites, software, 3D motion videos, or AI video ads.",
+    creator: "@techwebsid",
+    images: ["/twitter-image"],
   },
 };
 
@@ -41,7 +52,7 @@ export default function ContactPage() {
       {/* Hero Intro */}
       <section className="relative pt-40 sm:pt-48 pb-12 flex flex-col items-center text-center px-6">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-purple-500/15 border border-purple-400/30 text-purple-300 text-xs font-black uppercase tracking-widest mb-6">
-          <Sparkles className="w-3.5 h-3.5 text-purple-400" /> Direct Founder Access
+          Direct Founder Access
         </div>
 
         <h1 className="text-5xl sm:text-7xl lg:text-8xl font-black tracking-tight text-white leading-[1.04] max-w-5xl">

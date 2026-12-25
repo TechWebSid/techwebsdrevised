@@ -1,0 +1,28 @@
+{
+  "name": "TechWebSid",
+  "url": "https://techwebsid.in",
+  "logo": "https://techwebsid.in/tws-logo.png",
+  "founder": "Siddharth Srivastava",
+  "location": "Lucknow, Uttar Pradesh, India",
+  "contact": {
+    "email": "techwebsid@gmail.com",
+    "whatsapp": "+91 89570 35412"
+  },
+  "description": "TechWebSid builds fast Next.js websites, custom software, 3D motion videos, and creative 3D & AI video ads directly for brands and businesses worldwide.",
+  "services": [
+    { "name": "Websites & E-Commerce Development", "url": "https://techwebsid.in/services/website-development" },
+    { "name": "Custom Software & Web App Development", "url": "https://techwebsid.in/services/custom-software-development" },
+    { "name": "3D Motion Videos & Product Launch Films", "url": "https://techwebsid.in/services/3d-motion-videos" },
+    { "name": "Creative 3D Ads & AI Video Ad Production", "url": "https://techwebsid.in/services/ai-video-ads" }
+  ],
+  "blog": "https://techwebsid.in/blog",
+  "rss": "https://techwebsid.in/feed.xml",
+  "featuredAd": {
+    "title": "Monster Energy — Unofficial 3D Spec Ad",
+    "disclaimer": "Unofficial spec ad — not affiliated with or endorsed by Monster Energy.",
+    "videoUrl": "https://techwebsid.in/videos/monster-ad.mp4",
+    "posterUrl": "https://techwebsid.in/videos/monster-ad-poster.jpg",
+    "duration": "37s"
+  },
+  "lastUpdated": "2026-12-25"
+}

@@ -7,7 +7,6 @@ import {
   Mail, 
   MapPin, 
   Clock, 
-  Sparkles, 
   CheckCircle2, 
   MessageSquare,
   ArrowUpRight,
@@ -23,11 +22,11 @@ export default function ContactSection() {
   const [submitted, setSubmitted] = useState(false);
 
   const services = [
-    "New Business Website",
-    "Online Store (E-Commerce)",
-    "Website Redesign & Speedup",
-    "Custom Booking / Portal",
-    "Other Project",
+    "Business Website / E-Commerce",
+    "Custom Software / Web App",
+    "3D Motion Video",
+    "Creative 3D / AI Ads",
+    "Full Web + Ad Package",
   ];
 
   const budgets = [
@@ -61,7 +60,7 @@ export default function ContactSection() {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-14 sm:mb-18">
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-purple-500/15 border border-purple-400/30 text-purple-300 text-xs font-black uppercase tracking-widest mb-4">
-            <Sparkles className="w-3.5 h-3.5 text-purple-400" /> Start Your Project
+            Start Your Project
           </span>
           <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
             Let's Build A Website That <br />
@@ -150,7 +149,7 @@ export default function ContactSection() {
             {/* Quick Instant WhatsApp Box */}
             <div className="rounded-3xl p-6 bg-gradient-to-r from-emerald-950/40 to-[#131522] border border-emerald-500/30 flex items-center justify-between gap-4">
               <div>
-                <h4 className="text-sm font-bold text-white">Prefer a fast chat on WhatsApp?</h4>
+                <h3 className="text-sm font-bold text-white">Prefer a fast chat on WhatsApp?</h3>
                 <p className="text-xs text-slate-300 mt-0.5">+91 89570 35412 • Quick direct replies.</p>
               </div>
               <a

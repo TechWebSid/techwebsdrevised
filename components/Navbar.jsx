@@ -23,6 +23,7 @@ export default function Navbar() {
     { label: "About", href: "/about" },
     { label: "Services", href: "/services" },
     { label: "Work", href: "/work" },
+    { label: "Blog", href: "/blog" },
     { label: "Contact", href: "/contact" },
   ];
 
@@ -61,11 +62,13 @@ export default function Navbar() {
               onTouchStart={() => router.prefetch("/")}
               className="flex items-center gap-2.5 group"
             >
-              <div className="relative w-9 h-9 rounded-xl bg-white border border-slate-200/80 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform p-1">
+              <div className="relative w-9 h-9 rounded-xl bg-[#090b12] border border-slate-200/80 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform overflow-hidden">
                 <img
-                  src="/logo-transparent.png"
+                  src="/tws-logo.png"
                   alt="TechWebSid Logo"
-                  className="w-full h-full object-contain"
+                  width={36}
+                  height={36}
+                  className="w-full h-full object-cover"
                 />
                 {/* Live Availability Beacon */}
                 <span className="absolute -top-0.5 -right-0.5 flex h-2.5 w-2.5">

@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { Sparkles, CheckCircle2, Zap, ArrowUpRight, ShieldCheck, Smartphone, Search, Users, Clock } from "lucide-react";
+import { CheckCircle2, Zap, ArrowUpRight, ShieldCheck, Smartphone, Search, Users, Clock } from "lucide-react";
 import Link from "next/link";
 
 export default function TrustMetricsBar() {
@@ -65,11 +65,11 @@ export default function TrustMetricsBar() {
           <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-8 border-b border-slate-800/80 gap-4">
             <div>
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-purple-400 mb-1">
-                <Sparkles className="w-4 h-4" /> Real Client Guarantees
+                <ShieldCheck className="w-4 h-4" /> Real Client Guarantees
               </div>
-              <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+              <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
                 Designed to Deliver Real Business Growth
-              </h3>
+              </h2>
             </div>
 
             {/* Interactive Speed Check Simulation */}
@@ -110,9 +110,9 @@ export default function TrustMetricsBar() {
             <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30 text-xs font-bold uppercase tracking-wider mb-3">
               <ShieldCheck className="w-3.5 h-3.5 text-purple-300" /> Direct 1-on-1 Collaboration
             </span>
-            <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
               You Work Directly With Me. No Junior Trainees.
-            </h3>
+            </h2>
             <p className="mt-2 text-sm text-slate-300 leading-relaxed font-normal">
               When you hire TechWebSid, you don't get passed to an entry-level intern or an account manager. Every screen, button, and Google SEO tag is personally built and tested by Siddharth Srivastava.
             </p>

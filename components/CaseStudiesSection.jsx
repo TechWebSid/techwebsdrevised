@@ -9,7 +9,6 @@ import {
   Smartphone, 
   Monitor, 
   CheckCircle2, 
-  Sparkles, 
   Building2, 
   ShoppingBag, 
   Star,
@@ -24,7 +23,7 @@ import Link from "next/link";
 export default function CaseStudiesSection() {
   const [activeFilter, setActiveFilter] = useState("All");
 
-  const categories = ["All", "Client Websites", "E-Commerce & Retail", "Web Applications", "Creative Studios"];
+  const categories = ["All", "Creative 3D & AI Ads", "Client Websites", "E-Commerce & Retail", "Web Applications", "Creative Studios"];
 
   const projects = [
     {
@@ -61,7 +60,7 @@ export default function CaseStudiesSection() {
       accentBorder: "group-hover:border-rose-400/60",
       badgeBg: "bg-rose-500/15 text-rose-300 border-rose-500/30",
       glow: "bg-rose-500/20",
-      icon: Sparkles,
+      icon: Star,
     },
     {
       id: "chef-henry-rivera",
@@ -196,6 +195,88 @@ export default function CaseStudiesSection() {
           ))}
         </div>
 
+        {/* Featured Creative 3D Ad Spotlight: Monster Energy */}
+        {(activeFilter === "All" || activeFilter === "Creative 3D & AI Ads") && (
+          <div className="mb-8 sm:mb-10 rounded-3xl p-5 sm:p-8 bg-gradient-to-br from-[#071a0e] via-[#0b2313] to-[#08120c] border border-emerald-500/35 shadow-[0_24px_60px_rgba(16,185,129,0.14)] overflow-hidden relative">
+            <div className="absolute -top-20 -right-20 w-72 h-72 bg-lime-400/15 rounded-full blur-3xl pointer-events-none" />
+            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+              <div className="lg:col-span-5 flex justify-center">
+                <div className="w-full max-w-[290px] sm:max-w-[320px] rounded-[28px] overflow-hidden border border-emerald-400/35 bg-black shadow-[0_20px_50px_rgba(0,0,0,0.7)] aspect-[9/16]">
+                  <video
+                    controls
+                    playsInline
+                    preload="metadata"
+                    poster="/videos/monster-ad-poster.jpg"
+                    className="w-full h-full object-cover"
+                    aria-label="Monster Energy 3D Commercial Ad by TechWebSid"
+                  >
+                    <source src="/videos/monster-ad.mp4" type="video/mp4" />
+                    Your browser does not support HTML5 video playback.
+                  </video>
+                </div>
+              </div>
+
+              <div className="lg:col-span-7 flex flex-col justify-center space-y-4">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-lime-400/15 border border-lime-400/35 text-lime-300 text-[11px] font-black uppercase tracking-wider">
+                    <Video className="w-3.5 h-3.5" /> Unofficial Spec Ad • 3D Commercial
+                  </span>
+                  <span className="px-2.5 py-1 rounded-full bg-white/10 text-emerald-200 text-[11px] font-bold">
+                    37s • 9:16 Reels Format
+                  </span>
+                </div>
+
+                <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight leading-tight">
+                  Monster Energy — Unofficial 3D Spec Ad
+                </h3>
+                <p className="text-sm text-slate-300 leading-relaxed">
+                  High-energy unofficial spec ad built completely in code and 3D motion — featuring dynamic product reveals, kinetic typography, aggressive pacing, and synced sound design for paid social and launch campaigns.
+                </p>
+                <p className="text-[11px] text-emerald-200/75 leading-relaxed">
+                  Unofficial spec ad created by TechWebSid to demonstrate 3D CGI &amp; commercial motion capabilities. Not affiliated with or endorsed by Monster Energy.
+                </p>
+
+                <div className="grid grid-cols-3 gap-2.5 pt-1">
+                  <div className="p-2.5 rounded-xl bg-black/40 border border-white/10">
+                    <span className="text-[10px] font-bold text-slate-400 block">Runtime</span>
+                    <span className="text-xs font-black text-lime-300">37 sec</span>
+                  </div>
+                  <div className="p-2.5 rounded-xl bg-black/40 border border-white/10">
+                    <span className="text-[10px] font-bold text-slate-400 block">Pipeline</span>
+                    <span className="text-xs font-black text-emerald-300">3D CGI</span>
+                  </div>
+                  <div className="p-2.5 rounded-xl bg-black/40 border border-white/10">
+                    <span className="text-[10px] font-bold text-slate-400 block">Use Case</span>
+                    <span className="text-xs font-black text-white">Reels / Ads</span>
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap gap-1.5">
+                  {["3D Product Animation", "Unofficial Spec Ad", "AI & Motion", "Sound Design"].map((tag) => (
+                    <span
+                      key={tag}
+                      className="px-2.5 py-1 rounded-lg bg-white/[0.06] text-emerald-100 text-[11px] font-semibold border border-emerald-400/20"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+
+                <div className="pt-2">
+                  <Link
+                    href="/contact"
+                    prefetch={true}
+                    className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-lime-400 hover:bg-lime-300 text-slate-950 font-black text-xs sm:text-sm transition-all shadow-lg shadow-lime-400/20 active:scale-95"
+                  >
+                    <span>Order a 3D or AI Ad</span>
+                    <ArrowUpRight className="w-4 h-4" />
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
+
         {/* Projects Bento Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-8">
           <AnimatePresence mode="popLayout">
@@ -205,7 +286,7 @@ export default function CaseStudiesSection() {
                 <motion.div
                   key={proj.id}
                   layout
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={false}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, scale: 0.95 }}
                   transition={{ duration: 0.35, delay: idx * 0.06 }}

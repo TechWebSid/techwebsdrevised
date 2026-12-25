@@ -12,11 +12,26 @@ import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: "TechWebSid — Web Design & Full-Stack Development Studio | India",
+  title: { absolute: "TechWebSid — Websites, Software, 3D Motion & AI Ads" },
   description:
-    "TechWebSid by Siddharth Srivastava builds lightning-fast Next.js websites, e-commerce stores, and custom web platforms that rank on Google and turn visitors into paying clients.",
+    "TechWebSid builds fast Next.js websites, custom software, 3D motion videos, and creative 3D & AI video ads directly for brands and businesses worldwide.",
   alternates: {
     canonical: "https://techwebsid.in",
+  },
+};
+
+const monsterVideoJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  name: "Monster Energy — Unofficial 3D Spec Ad by TechWebSid",
+  description:
+    "Unofficial 37-second vertical 3D spec ad created by Siddharth Srivastava at TechWebSid to showcase 3D CGI product animation, kinetic typography, and sound design. Not affiliated with or endorsed by Monster Energy.",
+  thumbnailUrl: "https://techwebsid.in/videos/monster-ad-poster.jpg",
+  uploadDate: "2026-12-22T00:00:00Z",
+  duration: "PT37S",
+  contentUrl: "https://techwebsid.in/videos/monster-ad.mp4",
+  publisher: {
+    "@id": "https://techwebsid.in/#organization",
   },
 };
 
@@ -29,7 +44,7 @@ const faqJsonLd = {
       name: "Who is the founder of TechWebSid and what services does he offer?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "TechWebSid is founded by Siddharth Srivastava, a full-stack web developer and principal engineer based in India. He specializes in high-performance Next.js business websites, e-commerce stores, conversion UI/UX design, AI integrations, and technical Google SEO.",
+        text: "TechWebSid is founded by Siddharth Srivastava in Lucknow, India. Services include Next.js business websites, e-commerce stores, custom software and web apps, 3D motion videos and product launch films, creative 3D commercial ads, AI video ads, and technical SEO.",
       },
     },
     {
@@ -81,6 +96,10 @@ export default function Home() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(monsterVideoJsonLd) }}
       />
       <Navbar />
       <HeroSection />

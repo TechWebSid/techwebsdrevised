@@ -7,7 +7,6 @@ import {
   Quote,
   CheckCircle2,
   TrendingUp,
-  Sparkles,
   ExternalLink,
   ShieldCheck,
   Globe
@@ -89,7 +88,6 @@ export default function TestimonialsSection() {
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 border-b border-slate-200/80 pb-8">
           <div className="max-w-2xl">
             <span className="inline-flex items-center gap-2 text-xs font-black tracking-widest uppercase text-[#6938ef] mb-3">
-              <Sparkles className="w-3.5 h-3.5 text-[#6938ef]" />
               Client Feedback & Social Proof
             </span>
             <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-slate-950 leading-[1.1]">
@@ -131,9 +129,8 @@ export default function TestimonialsSection() {
           {testimonials.map((item, idx) => (
             <motion.div
               key={item.name}
-              initial={{ opacity: 0, y: 25 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              initial={false}
+              animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: idx * 0.1 }}
               className="group relative rounded-3xl p-7 sm:p-8 bg-white/95 backdrop-blur-md border border-slate-200/90 shadow-[0_4px_30px_rgba(0,0,0,0.03)] hover:shadow-[0_20px_50px_rgba(105,56,239,0.08)] hover:border-purple-300 transition-all duration-300 flex flex-col justify-between"
             >
@@ -153,9 +150,9 @@ export default function TestimonialsSection() {
                 </div>
 
                 {/* Quote Text */}
-                <p className="text-slate-700 text-sm sm:text-base leading-relaxed font-normal relative z-10">
-                  "{item.content}"
-                </p>
+                <blockquote className="text-slate-700 text-sm sm:text-base leading-relaxed font-normal relative z-10">
+                  &ldquo;{item.content}&rdquo;
+                </blockquote>
 
                 {/* Live project link if it's a real live project */}
                 {item.isRealProject && item.liveUrl && (
@@ -185,7 +182,7 @@ export default function TestimonialsSection() {
                   </div>
                   <div>
                     <div className="text-sm font-extrabold text-slate-950 flex items-center gap-1.5">
-                      <span>{item.name}</span>
+                      <cite className="not-italic">{item.name}</cite>
                       <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500 fill-emerald-50" />
                     </div>
                     <div className="text-xs text-slate-500 font-medium leading-tight mt-0.5">

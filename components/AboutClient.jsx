@@ -7,7 +7,6 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { 
   MapPin, 
-  Sparkles,
 } from "lucide-react";
 
 export default function AboutClient() {
@@ -39,14 +38,14 @@ export default function AboutClient() {
   ];
 
   const techStack = [
-    { name: "Next.js 16 (App Router)", category: "Core Framework", level: "Expert" },
-    { name: "React 19 & TypeScript", category: "Language & Runtime", level: "Native" },
-    { name: "Tailwind CSS v4", category: "Design Architecture", level: "Mastery" },
-    { name: "Three.js & WebGL", category: "3D Motion", level: "Advanced" },
-    { name: "Framer Motion & GSAP", category: "Micro-Interactions", level: "Fluid" },
-    { name: "PostgreSQL & Supabase", category: "Relational Data", level: "Production" },
-    { name: "Serverless & Edge APIs", category: "Infrastructure", level: "Global" },
-    { name: "Gemini & OpenAI APIs", category: "AI Orchestration", level: "Autonomous" },
+    { name: "Next.js 16 (App Router)", category: "Web & SaaS", level: "Expert" },
+    { name: "React 19 & TypeScript", category: "Full-Stack", level: "Native" },
+    { name: "PostgreSQL & Supabase", category: "Software & Data", level: "Production" },
+    { name: "Three.js, Blender & WebGL", category: "3D Motion", level: "Advanced" },
+    { name: "Remotion & GSAP", category: "Motion Video", level: "Fluid" },
+    { name: "AI Video & Ad Pipelines", category: "Creative Ads", level: "Studio" },
+    { name: "Serverless & WebRTC", category: "Infrastructure", level: "Global" },
+    { name: "Gemini & OpenAI APIs", category: "AI Systems", level: "Autonomous" },
   ];
 
   return (
@@ -61,16 +60,16 @@ export default function AboutClient() {
 
         <div className="max-w-5xl mx-auto px-6 sm:px-10 text-center relative z-10">
           <motion.div
-            initial={{ opacity: 0, y: -10 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border border-purple-200 text-[#6938ef] text-xs font-black uppercase tracking-widest mb-6 shadow-sm"
           >
-            <Sparkles className="w-3.5 h-3.5" /> The Studio Story
+            The Studio Story
           </motion.div>
 
           <motion.h1
-            initial={{ opacity: 0, y: 15 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-5xl sm:text-7xl lg:text-8xl font-black tracking-tight text-slate-950 leading-[1.04]"
@@ -80,12 +79,12 @@ export default function AboutClient() {
           </motion.h1>
 
           <motion.p
-            initial={{ opacity: 0, y: 15 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mt-8 text-base sm:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed font-normal"
           >
-            TechWebSid was founded by Siddharth Srivastava in India out of frustration with bloated, bureaucratic agencies that charge enterprise fees for mediocre templates. We bridge brutal full-stack software logic with cinematic, revenue-driving aesthetics for clients worldwide.
+            TechWebSid was founded by Siddharth Srivastava in India to unite full-stack web & software engineering with 3D motion videos, creative 3D commercials, and AI video ads — delivered directly for clients worldwide.
           </motion.p>
         </div>
       </section>
@@ -227,9 +226,9 @@ export default function AboutClient() {
                     {tech.level}
                   </span>
                 </div>
-                <h4 className="font-extrabold text-sm sm:text-base text-white group-hover:text-purple-300 transition-colors">
+                <h3 className="font-extrabold text-sm sm:text-base text-white group-hover:text-purple-300 transition-colors">
                   {tech.name}
-                </h4>
+                </h3>
               </div>
             ))}
           </div>

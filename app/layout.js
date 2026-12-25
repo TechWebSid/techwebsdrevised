@@ -19,14 +19,19 @@ const outfit = Outfit({
 });
 
 export const metadata = {
+  alternates: {
+    types: {
+      "application/rss+xml": "https://techwebsid.in/feed.xml",
+    },
+  },
   metadataBase: new URL("https://techwebsid.in"),
   applicationName: "TechWebSid",
   title: {
-    default: "TechWebSid — Web Design & Full-Stack Development Studio | India",
+    default: "TechWebSid — Websites, Software, 3D Motion & AI Ads",
     template: "%s | TechWebSid",
   },
   description:
-    "TechWebSid is a boutique web design and full-stack development studio founded by Siddharth Srivastava in Lucknow, India. We build lightning-fast Next.js websites, online stores, and custom web platforms for businesses worldwide.",
+    "TechWebSid builds fast Next.js websites, custom software, 3D motion videos, and creative 3D & AI video ads directly for brands and businesses worldwide.",
   keywords: [
     "techwebsid",
     "TechWebSid",
@@ -59,9 +64,9 @@ export const metadata = {
     telephone: true,
   },
   openGraph: {
-    title: "TechWebSid — High-Performance Web Design & Engineering Studio",
+    title: "TechWebSid — Websites, Software, 3D Motion & AI Ads",
     description:
-      "Modern, ultra-fast business websites, e-commerce stores, and custom web platforms built directly by Siddharth Srivastava at TechWebSid for clients worldwide.",
+      "TechWebSid builds fast Next.js websites, custom software, 3D motion videos, and creative 3D & AI video ads directly for brands and businesses worldwide.",
     url: "https://techwebsid.in",
     siteName: "TechWebSid",
     locale: "en_US",
@@ -71,15 +76,15 @@ export const metadata = {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "TechWebSid — Web Design & Full-Stack Development Studio",
+        alt: "TechWebSid — Websites, Software, 3D Motion & AI Ads",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "TechWebSid — Web Design & Full-Stack Development Studio",
+    title: "TechWebSid — Websites, Software, 3D Motion & AI Ads",
     description:
-      "High-converting Next.js websites, online stores, and digital products engineered directly by Siddharth Srivastava at TechWebSid.",
+      "Next.js websites, custom software, 3D motion videos, and creative 3D & AI video ads built directly by Siddharth Srivastava at TechWebSid.",
     creator: "@techwebsid",
     images: ["/twitter-image"],
   },
@@ -113,10 +118,12 @@ export default function RootLayout({ children }) {
         knowsAbout: [
           "Next.js",
           "React",
-          "Full-Stack Web Development",
-          "Technical SEO",
+          "Custom Software Development",
           "E-Commerce Architecture",
-          "UI/UX Design",
+          "3D Motion Videos",
+          "Creative 3D Ads",
+          "AI Video Ads",
+          "Technical SEO",
         ],
         sameAs: [
           "https://www.linkedin.com/in/techwebsid",
@@ -131,7 +138,7 @@ export default function RootLayout({ children }) {
         alternateName: ["techwebsid", "techwebsid.in", "TechWebSid Digital Studio"],
         url: "https://techwebsid.in",
         description:
-          "Boutique web design and full-stack Next.js development studio founded by Siddharth Srivastava in India, working directly with international clients in the United States, UK, Canada, Australia, and UAE.",
+          "TechWebSid builds fast Next.js websites, custom software, 3D motion videos, and creative 3D & AI video ads directly for brands and businesses worldwide.",
         email: "techwebsid@gmail.com",
         telephone: "+91-8957035412",
         address: {
@@ -142,7 +149,7 @@ export default function RootLayout({ children }) {
         },
         logo: {
           "@type": "ImageObject",
-          url: "https://techwebsid.in/logo.png",
+          url: "https://techwebsid.in/tws-logo.png",
           width: 1024,
           height: 1024,
         },
@@ -159,11 +166,11 @@ export default function RootLayout({ children }) {
       {
         "@type": "ProfessionalService",
         "@id": "https://techwebsid.in/#service",
-        name: "TechWebSid — Web Design & Development Studio",
+        name: "TechWebSid — Websites, Software, 3D Motion & AI Ads",
         url: "https://techwebsid.in",
         image: "https://techwebsid.in/opengraph-image",
         description:
-          "Custom business websites, e-commerce stores, SaaS platforms, and technical SEO engineered with Next.js by Siddharth Srivastava.",
+          "TechWebSid builds fast Next.js websites, custom software, 3D motion videos, and creative 3D & AI video ads directly for brands and businesses worldwide.",
         address: {
           "@type": "PostalAddress",
           addressLocality: "Lucknow",
@@ -187,31 +194,62 @@ export default function RootLayout({ children }) {
         },
         hasOfferCatalog: {
           "@type": "OfferCatalog",
-          name: "TechWebSid Web Engineering Services",
+          name: "TechWebSid Services",
           itemListElement: [
             {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "Bespoke Next.js Website & SaaS Development",
+                name: "Websites & E-Commerce Development",
+                url: "https://techwebsid.in/services/website-development",
+                description: "Custom Next.js business websites, landing pages, redesigns, and online stores with technical SEO.",
               },
             },
             {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "E-Commerce & Commercial Catalog Platforms",
+                name: "Custom Software & Web App Development",
+                url: "https://techwebsid.in/services/custom-software-development",
+                description: "Full-stack SaaS MVPs, dashboards, booking portals, real-time WebRTC apps, and AI automations.",
               },
             },
             {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "Website Speed Optimization & Technical SEO",
+                name: "3D Motion Videos & Product Launch Films",
+                url: "https://techwebsid.in/services/3d-motion-videos",
+                description: "Code-driven 3D animations, launch films, and kinetic reels crafted with Blender, Three.js, and Remotion.",
+              },
+            },
+            {
+              "@type": "Offer",
+              itemOffered: {
+                "@type": "Service",
+                name: "Creative 3D Ads & AI Video Ad Production",
+                url: "https://techwebsid.in/services/ai-video-ads",
+                description: "Scroll-stopping 3D commercial ads and AI video ad sets for Instagram Reels, Meta, YouTube Shorts, and TikTok.",
               },
             },
           ],
         },
+        review: [
+          {
+            "@type": "Review",
+            author: { "@type": "Person", name: "Vineet Srivastava" },
+            reviewBody:
+              "Siddharth built our complete digital product catalog for Shree Shyam Sales. With his fast mobile catalog and direct 1-tap WhatsApp ordering, our retail and wholesale buyers can review specifications and send inquiries immediately.",
+            reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
+          },
+          {
+            "@type": "Review",
+            author: { "@type": "Person", name: "Astro Aashutosh Divyadarshi" },
+            reviewBody:
+              "Siddharth crafted a divine, high-trust website that loads in under a second. Devotees and clients can book consultations directly over WhatsApp with just one click. Over 1,500 people have booked through the platform so far.",
+            reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
+          },
+        ],
       },
       {
         "@type": "WebSite",
@@ -220,8 +258,10 @@ export default function RootLayout({ children }) {
         name: "TechWebSid",
         alternateName: ["techwebsid", "techwebsid.in", "TechWebSid Studio"],
         description:
-          "Official website of TechWebSid — web design and full-stack development studio by Siddharth Srivastava.",
+          "TechWebSid builds fast Next.js websites, custom software, 3D motion videos, and creative 3D & AI video ads directly for brands and businesses worldwide.",
         inLanguage: "en-US",
+        datePublished: "2025-01-01",
+        dateModified: "2026-12-25",
         publisher: {
           "@id": "https://techwebsid.in/#organization",
         },
@@ -235,6 +275,12 @@ export default function RootLayout({ children }) {
       className={`${plusJakartaSans.variable} ${outfit.variable} h-full antialiased`}
     >
       <head>
+        <link
+          rel="alternate"
+          type="application/rss+xml"
+          title="TechWebSid Insights & Guides"
+          href="https://techwebsid.in/feed.xml"
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

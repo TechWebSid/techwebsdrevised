@@ -7,7 +7,6 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import { 
   ArrowUpRight, 
-  Sparkles, 
   ExternalLink, 
   CheckCircle2,
   Globe,
@@ -24,6 +23,7 @@ export default function WorkClient() {
 
   const categories = [
     "All",
+    "Creative 3D & AI Ads",
     "Client Websites",
     "E-Commerce & Retail",
     "Web Applications",
@@ -75,7 +75,7 @@ export default function WorkClient() {
       accentColor: "text-rose-400",
       accentBg: "bg-rose-500/15 border-rose-500/30",
       accentBorder: "group-hover:border-rose-400/60",
-      icon: Sparkles,
+      icon: Globe,
     },
     {
       id: "chef-henry-rivera",
@@ -211,7 +211,7 @@ export default function WorkClient() {
 
         <div className="relative z-10 max-w-4xl mx-auto">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-purple-500/15 border border-purple-400/30 text-purple-300 text-xs font-black uppercase tracking-widest mb-6">
-            <Sparkles className="w-3.5 h-3.5 text-purple-400" /> Real Work • Live Verified Projects
+            Real Work • Live Verified Projects
           </div>
 
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.08]">
@@ -246,6 +246,88 @@ export default function WorkClient() {
 
       {/* Projects Grid Container */}
       <section className="relative z-10 max-w-6xl mx-auto px-4 sm:px-10 pb-24 sm:pb-28">
+        {/* Featured Creative Ad Video Showcase: Monster Energy */}
+        {(selectedCategory === "All" || selectedCategory === "Creative 3D & AI Ads") && (
+          <div className="mb-8 sm:mb-10 rounded-[28px] p-5 sm:p-8 bg-gradient-to-br from-[#071a0e] via-[#0c2615] to-[#07120b] border border-emerald-500/40 shadow-[0_24px_60px_rgba(16,185,129,0.16)] relative overflow-hidden">
+            <div className="absolute -top-24 -right-24 w-80 h-80 bg-lime-400/15 rounded-full blur-3xl pointer-events-none" />
+            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+              <div className="lg:col-span-5 flex justify-center">
+                <div className="w-full max-w-[290px] sm:max-w-[320px] rounded-[28px] overflow-hidden border border-emerald-400/35 bg-black shadow-[0_20px_50px_rgba(0,0,0,0.7)] aspect-[9/16]">
+                  <video
+                    controls
+                    playsInline
+                    preload="metadata"
+                    poster="/videos/monster-ad-poster.jpg"
+                    className="w-full h-full object-cover"
+                    aria-label="Monster Energy 3D Commercial Ad by TechWebSid"
+                  >
+                    <source src="/videos/monster-ad.mp4" type="video/mp4" />
+                    Your browser does not support HTML5 video playback.
+                  </video>
+                </div>
+              </div>
+
+              <div className="lg:col-span-7 space-y-4">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-lime-400/15 border border-lime-400/35 text-lime-300 text-xs font-black uppercase tracking-wider">
+                    <Video className="w-3.5 h-3.5" /> Unofficial Spec Ad • 3D Commercial
+                  </span>
+                  <span className="px-2.5 py-1 rounded-full bg-white/10 text-emerald-200 text-xs font-bold">
+                    37s • 9:16 Reels Format
+                  </span>
+                </div>
+
+                <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight leading-tight">
+                  Monster Energy — Unofficial 3D Spec Ad
+                </h2>
+                <p className="text-sm text-slate-300 leading-relaxed">
+                  Unofficial spec ad engineered with 3D CGI product animation, kinetic typography, dramatic lighting, and synced sound design — built to stop scrolling on Instagram Reels, YouTube Shorts, and paid social feeds.
+                </p>
+                <p className="text-[11px] text-emerald-200/75 leading-relaxed">
+                  Unofficial spec ad created by TechWebSid to demonstrate 3D CGI &amp; commercial motion capabilities. Not affiliated with or endorsed by Monster Energy.
+                </p>
+
+                <div className="grid grid-cols-3 gap-2.5">
+                  <div className="p-3 rounded-xl bg-black/40 border border-white/10">
+                    <span className="text-[10px] font-bold uppercase text-slate-400 block">Runtime</span>
+                    <span className="text-xs sm:text-sm font-black text-lime-300">37 sec</span>
+                  </div>
+                  <div className="p-3 rounded-xl bg-black/40 border border-white/10">
+                    <span className="text-[10px] font-bold uppercase text-slate-400 block">Format</span>
+                    <span className="text-xs sm:text-sm font-black text-emerald-300">HD MP4</span>
+                  </div>
+                  <div className="p-3 rounded-xl bg-black/40 border border-white/10">
+                    <span className="text-[10px] font-bold uppercase text-slate-400 block">Style</span>
+                    <span className="text-xs sm:text-sm font-black text-white">3D Motion</span>
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap gap-1.5">
+                  {["3D Product Ad", "Blender & Motion", "Commercial Edit", "Sound Design", "Unofficial Spec Ad"].map((tag) => (
+                    <span
+                      key={tag}
+                      className="px-2.5 py-1 rounded-lg bg-white/[0.06] text-emerald-100 text-[11px] font-semibold border border-emerald-400/20"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+
+                <div className="pt-2 flex flex-wrap gap-3">
+                  <Link
+                    href="/contact"
+                    prefetch={true}
+                    className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-lime-400 hover:bg-lime-300 text-slate-950 font-black text-xs sm:text-sm transition-all shadow-lg shadow-lime-400/20"
+                  >
+                    <span>Request a 3D or AI Ad</span>
+                    <ArrowUpRight className="w-4 h-4" />
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
+
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
           <AnimatePresence mode="popLayout">
             {filteredProjects.map((proj, idx) => {
@@ -254,7 +336,7 @@ export default function WorkClient() {
                 <motion.div
                   key={proj.id}
                   layout
-                  initial={{ opacity: 0, y: 25 }}
+                  initial={false}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, scale: 0.95 }}
                   transition={{ duration: 0.4, delay: idx * 0.08 }}

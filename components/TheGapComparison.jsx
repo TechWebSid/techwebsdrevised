@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { Check, X, ArrowRight, ShieldAlert, Sparkles, Scale, Zap } from "lucide-react";
+import { Check, X, ArrowRight, ShieldAlert, Scale, Zap } from "lucide-react";
 import Link from "next/link";
 
 export default function TheGapComparison() {
@@ -57,7 +57,7 @@ export default function TheGapComparison() {
         {/* Section Pill & Title */}
         <div className="text-center max-w-3xl mx-auto mb-14 sm:mb-16">
           <span className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-purple-500/15 border border-purple-400/30 text-purple-300 text-xs font-black uppercase tracking-widest mb-4 shadow-[0_0_20px_rgba(168,85,247,0.15)]">
-            <Sparkles className="w-3.5 h-3.5 text-purple-400" /> The Honest Difference
+            The Honest Difference
           </span>
           <h2 className="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
             The Traditional Agency Trap <br />
@@ -110,7 +110,7 @@ export default function TheGapComparison() {
           {/* Card 1: Traditional Agencies */}
           {(activeFilter === "all" || activeFilter === "agency") && (
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               className={`rounded-3xl p-7 sm:p-9 bg-[#161726]/80 border border-slate-800/80 backdrop-blur-xl flex flex-col justify-between shadow-2xl ${
                 activeFilter === "agency" ? "md:col-span-2 max-w-2xl mx-auto w-full" : ""
@@ -151,7 +151,7 @@ export default function TheGapComparison() {
           {/* Card 2: TechWebSid */}
           {(activeFilter === "all" || activeFilter === "techwebsid") && (
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               className={`relative rounded-3xl p-7 sm:p-9 bg-gradient-to-b from-[#221f45] via-[#1b1937] to-[#15132c] border-2 border-purple-400/60 shadow-[0_15px_60px_rgba(147,51,234,0.25)] backdrop-blur-xl flex flex-col justify-between ${
                 activeFilter === "techwebsid" ? "md:col-span-2 max-w-2xl mx-auto w-full" : ""
