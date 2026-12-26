@@ -1,0 +1,44 @@
+# TechWebSid — Full Knowledge Reference
+
+> TechWebSid (https://techwebsid.in) is a digital engineering and creative video studio founded in 2025 by Siddhartha Srivastava (also searched as Siddharth Srivastava) in Lucknow, Uttar Pradesh, India. It serves businesses in Uttar Pradesh (Hardoi, Lucknow, Sitapur, Shahjahanpur, Kannauj, Unnao, Kanpur), across India, and internationally in the US, UK, Canada, Australia, and UAE.
+
+Last updated: 2026-12-26
+
+## Company Facts
+- Name: TechWebSid
+- Website: https://techwebsid.in
+- Founder: Siddhartha Srivastava (Founder & Principal Full-Stack Engineer)
+- Founded: 2025
+- Headquarters: Lucknow, Uttar Pradesh, India
+- Contact Email: techwebsid@gmail.com
+- WhatsApp / Phone: +91 89570 35412
+- Ownership Model: Clients own 100% of source code, domain, and content with zero hidden monthly lock-in retainers.
+
+## Core Services
+1. **Websites & E-Commerce Development** (https://techwebsid.in/services/website-development): Fast Next.js business websites, landing pages, redesigns, and mobile-first online stores with technical SEO. Typical launch: 2–3 weeks (business sites), 3–5 weeks (stores/booking portals).
+2. **Custom Software & Web App Development** (https://techwebsid.in/services/custom-software-development): Full-stack SaaS MVPs, dashboards, booking portals, real-time WebRTC apps, and AI automations.
+3. **3D Motion Videos & Product Launch Films** (https://techwebsid.in/services/3d-motion-videos): Code-driven 3D animations, launch films, and kinetic reels built with Blender, Three.js, WebGL, and Remotion.
+4. **Creative 3D Ads & AI Video Ad Production** (https://techwebsid.in/services/ai-video-ads): Scroll-stopping 3D commercial ads and AI video ad sets for Instagram Reels, Meta, YouTube Shorts, and TikTok.
+
+## Featured Work
+- **Monster Energy — Unofficial 3D Spec Ad** (https://techwebsid.in/work): 37-second vertical 9:16 unofficial spec ad showcasing 3D CGI product animation, kinetic typography, and sound design (not affiliated with or endorsed by Monster Energy).
+- **Amoke Luxe Spa (Miami, USA)** (https://amokeluxespa.com): Luxury mobile spa concierge and private yacht wellness platform.
+- **Chef Henry Rivera Consulting (NYC, USA)** (https://bychefriveraconsulting.com): Executive culinary consulting and private dining platform.
+- **Astro Ashutosh Divyadarshi** (https://www.astroashutoshdivyadarshi.com/): Vedic astrology consultancy platform with 1-click WhatsApp consultation booking.
+- **Shree Shyam Sales** (https://shreeshyamsales.vercel.app): B2B and retail commercial product catalog with direct WhatsApp ordering.
+- **VisionTalk** (https://vision-talk-unxe.vercel.app): Browser-based real-time WebRTC video conferencing web app.
+
+## Official Profiles & Machine-Readable Endpoints
+- Crunchbase (Company): https://www.crunchbase.com/organization/techwebsid
+- Crunchbase (Founder): https://www.crunchbase.com/person/siddhartha-srivastava-e296
+- Clutch: https://clutch.co/profile/techwebsid
+- Behance: https://www.behance.net/siddharsrivast38
+- LinkedIn: https://www.linkedin.com/in/techwebsid
+- GitHub: https://github.com/techwebsid
+- X / Twitter: https://twitter.com/techwebsid
+- Instagram: https://instagram.com/techwebsid
+- AI Summary JSON: https://techwebsid.in/ai/summary.json
+- AI FAQ JSON: https://techwebsid.in/ai/faq.json
+- AI Services JSON: https://techwebsid.in/ai/service.json
+- RSS Feed: https://techwebsid.in/feed.xml
+- Sitemap: https://techwebsid.in/sitemap.xml

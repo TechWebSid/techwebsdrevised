@@ -132,9 +132,11 @@ export default function RootLayout({ children }) {
           "Technical SEO",
         ],
         sameAs: [
+          "https://www.crunchbase.com/person/siddhartha-srivastava-e296",
           "https://www.linkedin.com/in/techwebsid",
           "https://github.com/techwebsid",
           "https://twitter.com/techwebsid",
+          "https://www.behance.net/siddharsrivast38",
         ],
       },
       {
@@ -163,6 +165,9 @@ export default function RootLayout({ children }) {
           "@id": "https://techwebsid.in/#person",
         },
         sameAs: [
+          "https://www.crunchbase.com/organization/techwebsid",
+          "https://clutch.co/profile/techwebsid",
+          "https://www.behance.net/siddharsrivast38",
           "https://www.linkedin.com/in/techwebsid",
           "https://github.com/techwebsid",
           "https://twitter.com/techwebsid",
@@ -274,7 +279,7 @@ export default function RootLayout({ children }) {
           "TechWebSid builds fast Next.js websites, custom software, 3D motion videos, and creative 3D & AI video ads directly for brands and businesses worldwide.",
         inLanguage: "en-US",
         datePublished: "2025-01-01",
-        dateModified: "2026-12-25",
+        dateModified: "2026-12-26",
         publisher: {
           "@id": "https://techwebsid.in/#organization",
         },

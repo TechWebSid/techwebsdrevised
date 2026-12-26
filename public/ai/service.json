@@ -1,0 +1,69 @@
+{
+  "provider": "TechWebSid",
+  "founder": "Siddhartha Srivastava",
+  "url": "https://techwebsid.in",
+  "contactEmail": "techwebsid@gmail.com",
+  "contactPhone": "+91-8957035412",
+  "headquarters": "Lucknow, Uttar Pradesh, India",
+  "deliveryModel": "Remote Worldwide & Service Area across Uttar Pradesh, India",
+  "serviceAreas": [
+    "India",
+    "Hardoi, Uttar Pradesh",
+    "Lucknow, Uttar Pradesh",
+    "Sitapur, Uttar Pradesh",
+    "Shahjahanpur, Uttar Pradesh",
+    "Kannauj, Uttar Pradesh",
+    "Unnao, Uttar Pradesh",
+    "Kanpur, Uttar Pradesh",
+    "United States",
+    "United Kingdom",
+    "Canada",
+    "Australia",
+    "United Arab Emirates"
+  ],
+  "services": [
+    {
+      "id": "website-development",
+      "name": "Websites & E-Commerce Development",
+      "url": "https://techwebsid.in/services/website-development",
+      "description": "Custom Next.js business websites, landing pages, redesigns, and mobile-first online stores with technical SEO.",
+      "typicalTimeline": "2 to 5 weeks",
+      "stack": ["Next.js", "React", "Tailwind CSS", "JSON-LD Schema", "Technical SEO"]
+    },
+    {
+      "id": "custom-software-development",
+      "name": "Custom Software & Web App Development",
+      "url": "https://techwebsid.in/services/custom-software-development",
+      "description": "Full-stack SaaS MVPs, dashboards, booking portals, real-time WebRTC apps, and OpenAI/Gemini AI automations.",
+      "typicalTimeline": "3 to 8 weeks",
+      "stack": ["Next.js", "Node.js", "PostgreSQL", "WebRTC", "OpenAI / Gemini APIs"]
+    },
+    {
+      "id": "3d-motion-videos",
+      "name": "3D Motion Videos & Product Launch Films",
+      "url": "https://techwebsid.in/services/3d-motion-videos",
+      "description": "Code-driven 3D animations, launch films, and kinetic reels crafted with Blender, Three.js, WebGL, and Remotion.",
+      "typicalTimeline": "1 to 3 weeks",
+      "stack": ["Blender", "Three.js", "WebGL", "Remotion"]
+    },
+    {
+      "id": "ai-video-ads",
+      "name": "Creative 3D Ads & AI Video Ad Production",
+      "url": "https://techwebsid.in/services/ai-video-ads",
+      "description": "Scroll-stopping 3D commercial ads and AI video ad sets for Instagram Reels, Meta, YouTube Shorts, and TikTok.",
+      "typicalTimeline": "3 to 10 days",
+      "stack": ["3D CGI", "AI Video Generation", "Kinetic Typography", "Sound Design"]
+    }
+  ],
+  "profiles": {
+    "crunchbaseOrganization": "https://www.crunchbase.com/organization/techwebsid",
+    "crunchbaseFounder": "https://www.crunchbase.com/person/siddhartha-srivastava-e296",
+    "clutch": "https://clutch.co/profile/techwebsid",
+    "behance": "https://www.behance.net/siddharsrivast38",
+    "linkedin": "https://www.linkedin.com/in/techwebsid",
+    "github": "https://github.com/techwebsid",
+    "twitter": "https://twitter.com/techwebsid",
+    "instagram": "https://instagram.com/techwebsid"
+  },
+  "lastUpdated": "2026-12-26"
+}

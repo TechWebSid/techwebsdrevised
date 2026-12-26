@@ -262,6 +262,7 @@ export default function WorkClient() {
                     aria-label="Monster Energy 3D Commercial Ad by TechWebSid"
                   >
                     <source src="/videos/monster-ad.mp4" type="video/mp4" />
+                    <track kind="captions" src="/videos/monster-ad.vtt" srcLang="en" label="English captions" />
                     Your browser does not support HTML5 video playback.
                   </video>
                 </div>

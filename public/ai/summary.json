@@ -19,6 +19,16 @@
   ],
   "blog": "https://techwebsid.in/blog",
   "rss": "https://techwebsid.in/feed.xml",
+  "profiles": {
+    "crunchbaseOrganization": "https://www.crunchbase.com/organization/techwebsid",
+    "crunchbaseFounder": "https://www.crunchbase.com/person/siddhartha-srivastava-e296",
+    "clutch": "https://clutch.co/profile/techwebsid",
+    "behance": "https://www.behance.net/siddharsrivast38",
+    "linkedin": "https://www.linkedin.com/in/techwebsid",
+    "github": "https://github.com/techwebsid",
+    "twitter": "https://twitter.com/techwebsid",
+    "instagram": "https://instagram.com/techwebsid"
+  },
   "featuredAd": {
     "title": "Monster Energy — Unofficial 3D Spec Ad",
     "disclaimer": "Unofficial spec ad — not affiliated with or endorsed by Monster Energy.",

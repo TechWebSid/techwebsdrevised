@@ -33,7 +33,17 @@
 - [VisionTalk](https://vision-talk-unxe.vercel.app): Browser-based real-time WebRTC video conferencing web app.
 
 ## Profiles
+- [Crunchbase (Company)](https://www.crunchbase.com/organization/techwebsid): Official TechWebSid company profile.
+- [Crunchbase (Founder)](https://www.crunchbase.com/person/siddhartha-srivastava-e296): Founder profile for Siddhartha Srivastava.
+- [Clutch](https://clutch.co/profile/techwebsid): TechWebSid agency and service provider profile.
+- [Behance](https://www.behance.net/siddharsrivast38): Portfolio for 3D motion, UI/UX, and commercial ads.
 - [GitHub](https://github.com/techwebsid): Code repositories and engineering profile.
 - [LinkedIn](https://www.linkedin.com/in/techwebsid): Founder profile for Siddhartha Srivastava.
 - [X / Twitter](https://twitter.com/techwebsid): Updates and studio notes.
 - [Instagram](https://instagram.com/techwebsid): Motion and visual work.
+
+## AI Discovery Files
+- [Full Reference (llms-full.txt)](https://techwebsid.in/llms-full.txt): Extended studio reference, services, facts, and project list.
+- [Summary JSON](https://techwebsid.in/ai/summary.json): Structured studio overview.
+- [FAQ JSON](https://techwebsid.in/ai/faq.json): Structured frequently asked questions.
+- [Services JSON](https://techwebsid.in/ai/service.json): Structured service catalog and delivery timelines.

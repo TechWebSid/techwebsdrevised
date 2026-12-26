@@ -202,6 +202,38 @@ export default function TheGapComparison() {
 
         </div>
 
+        {/* Compact Semantic Comparison Table for Quick Scanning & AI Search */}
+        <div className="mt-12 rounded-3xl border border-slate-800/80 bg-[#121322]/90 overflow-hidden shadow-xl">
+          <div className="px-6 py-5 border-b border-slate-800/80">
+            <h3 className="text-lg font-black text-white tracking-tight">
+              TechWebSid vs. Typical Agency at a Glance
+            </h3>
+            <p className="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed max-w-3xl">
+              TechWebSid is a direct-founder studio led by Siddhartha Srivastava in Lucknow, India, serving businesses worldwide. Unlike traditional agencies that route projects through account managers and junior contractors over 3 to 6 months, TechWebSid ships Next.js websites in 2 to 3 weeks and online stores in 3 to 5 weeks. Clients communicate directly on WhatsApp or Google Meet and keep 100% ownership of their code, domain, and content with zero monthly lock-in retainers.
+            </p>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr className="bg-slate-900/80 text-slate-300 uppercase tracking-wider text-[11px]">
+                  <th className="py-3.5 px-6 font-bold border-b border-slate-800">Comparison Area</th>
+                  <th className="py-3.5 px-6 font-bold border-b border-slate-800 text-rose-300">Typical Agency</th>
+                  <th className="py-3.5 px-6 font-bold border-b border-slate-800 text-purple-300">TechWebSid (Direct Founder)</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-800/70">
+                {comparisonData.map((row) => (
+                  <tr key={row.feature} className="hover:bg-white/[0.02] transition-colors">
+                    <td className="py-3.5 px-6 font-semibold text-white whitespace-nowrap">{row.feature}</td>
+                    <td className="py-3.5 px-6 text-slate-400">{row.agency}</td>
+                    <td className="py-3.5 px-6 text-slate-200 font-medium">{row.techwebsid}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
       </div>
     </section>
   );

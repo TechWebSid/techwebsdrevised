@@ -197,6 +197,7 @@ export default async function DedicatedServicePage({ params }) {
                   aria-label="Monster Energy Unofficial 3D Spec Ad by TechWebSid"
                 >
                   <source src="/videos/monster-ad.mp4" type="video/mp4" />
+                  <track kind="captions" src="/videos/monster-ad.vtt" srcLang="en" label="English captions" />
                 </video>
               </div>
             </div>
