@@ -1,6 +1,6 @@
 # TechWebSid
 
-> TechWebSid (techwebsid.in) is a digital engineering and creative video studio founded by Siddharth Srivastava in Lucknow, India. It builds fast Next.js websites, e-commerce stores, custom software and web apps, 3D motion videos, and creative 3D and AI video ads for clients worldwide.
+> TechWebSid (techwebsid.in) is a digital engineering and creative video studio founded by Siddhartha Srivastava (also searched as Siddharth Srivastava) in Uttar Pradesh, India, delivering globally to clients in the US, UK, Canada, UAE, Australia, and India. It builds fast Next.js websites, e-commerce stores, custom software and web apps, 3D motion videos, and creative 3D and AI video ads.
 
 ## Dedicated Service Pages
 - [Website & E-Commerce Development](https://techwebsid.in/services/website-development): Custom Next.js business websites, landing pages, redesigns, and mobile-first online stores with technical SEO.
@@ -13,7 +13,8 @@
 - [All Services](https://techwebsid.in/services): Detailed overview across websites, custom software, 3D motion videos, and creative 3D & AI ads.
 - [Work & Portfolio](https://techwebsid.in/work): Playable unofficial Monster Energy 3D spec ad and verified live client websites.
 - [Insights & Blog](https://techwebsid.in/blog): Practical buyer guides on 3D ad costs, Next.js vs WordPress, AI video ads, and custom software.
-- [About Siddharth Srivastava](https://techwebsid.in/about): Founder bio, studio principles, and engineering + 3D/AI production stack.
+- [About Siddhartha Srivastava](https://techwebsid.in/about): Founder bio, studio principles, and engineering + 3D/AI production stack.
+- [Hardoi & Uttar Pradesh Service Area](https://techwebsid.in/web-developer-hardoi): Digital services across Hardoi, Lucknow, Sitapur, Shahjahanpur, Kannauj, Unnao, and Kanpur, UP.
 - [Contact](https://techwebsid.in/contact): Direct email (techwebsid@gmail.com) and WhatsApp (+91 89570 35412) inquiry channel.
 - [RSS Feed](https://techwebsid.in/feed.xml): XML feed of published TechWebSid guides.
 
@@ -33,6 +34,6 @@
 
 ## Profiles
 - [GitHub](https://github.com/techwebsid): Code repositories and engineering profile.
-- [LinkedIn](https://www.linkedin.com/in/techwebsid): Founder profile for Siddharth Srivastava.
+- [LinkedIn](https://www.linkedin.com/in/techwebsid): Founder profile for Siddhartha Srivastava.
 - [X / Twitter](https://twitter.com/techwebsid): Updates and studio notes.
 - [Instagram](https://instagram.com/techwebsid): Motion and visual work.

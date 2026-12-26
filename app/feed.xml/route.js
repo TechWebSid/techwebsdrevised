@@ -28,7 +28,7 @@ export async function GET() {
   <channel>
     <title>TechWebSid Insights &amp; Guides</title>
     <link>${siteUrl}/blog</link>
-    <description>Practical guides on Next.js websites, custom software, 3D motion videos, and creative AI video ads by Siddharth Srivastava.</description>
+    <description>Practical guides on Next.js websites, custom software, 3D motion videos, and creative AI video ads by Siddhartha Srivastava.</description>
     <language>en-us</language>
     <atom:link href="${siteUrl}/feed.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>${new Date("2026-12-25T00:00:00.000Z").toUTCString()}</lastBuildDate>

@@ -12,12 +12,12 @@ export default function TheGapComparison() {
     {
       feature: "Who Builds Your Website",
       agency: "Passed down to inexperienced junior interns or outsourced trainees",
-      techwebsid: "100% personally designed & coded by Siddharth Srivastava",
+      techwebsid: "100% personally designed & coded by Siddhartha Srivastava",
     },
     {
       feature: "Communication & Updates",
       agency: "Account managers, formal ticket queues, and 3-day email delays",
-      techwebsid: "Direct WhatsApp chat with Siddharth for quick answers & updates",
+      techwebsid: "Direct WhatsApp chat with Siddhartha for quick answers & updates",
     },
     {
       feature: "Delivery Timeline",
@@ -193,7 +193,7 @@ export default function TheGapComparison() {
                   prefetch={true}
                   className="w-full inline-flex items-center justify-center gap-2 py-3.5 rounded-full bg-white text-slate-950 hover:bg-purple-400 hover:text-slate-950 font-bold text-xs sm:text-sm uppercase tracking-wider transition-all active:scale-95 shadow-lg shadow-white/10"
                 >
-                  <span>Work Directly With Siddharth</span>
+                  <span>Work Directly With Siddhartha</span>
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>

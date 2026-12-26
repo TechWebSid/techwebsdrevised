@@ -31,7 +31,7 @@ export default function Footer() {
 
   const navLinks = [
     { label: "Home", href: "/" },
-    { label: "About Siddharth", href: "/about" },
+    { label: "About Siddhartha", href: "/about" },
     { label: "Services", href: "/services" },
     { label: "Client Work", href: "/work" },
     { label: "Insights / Blog", href: "/blog" },
@@ -147,10 +147,10 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-slate-400 text-sm leading-relaxed max-w-sm">
-              High-performance websites and digital products crafted directly by Siddharth Srivastava in India. Partnering with ambitious businesses and founders worldwide.
+              High-performance websites and digital products crafted directly by Siddhartha Srivastava in India. Partnering with ambitious businesses and founders worldwide.
             </p>
             <div className="text-xs text-slate-400 pt-1 font-medium">
-              Siddharth Srivastava • Founder & Lead Engineer
+              Siddhartha Srivastava • Founder & Lead Engineer
             </div>
           </div>
 
@@ -221,6 +221,7 @@ export default function Footer() {
             © {new Date().getFullYear()} TechWebSid. Built with care in India • Serving Global Clients.
           </div>
           <div className="flex items-center gap-6">
+            <Link href="/web-developer-hardoi" className="hover:text-slate-300 transition-colors">Uttar Pradesh</Link>
             <Link href="/privacy" className="hover:text-slate-300 transition-colors">Privacy</Link>
             <Link href="/terms" className="hover:text-slate-300 transition-colors">Terms</Link>
             <Link href="/feed.xml" className="hover:text-slate-300 transition-colors">RSS</Link>

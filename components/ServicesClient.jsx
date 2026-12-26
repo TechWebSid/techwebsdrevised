@@ -86,7 +86,7 @@ export default function ServicesClient() {
     {
       step: "01",
       name: "Discover & Scope",
-      desc: "Direct interview with Siddharth to dissect your business objectives, competitor landscape, and technical specifications.",
+      desc: "Direct interview with Siddhartha to dissect your business objectives, competitor landscape, and technical specifications.",
     },
     {
       step: "02",

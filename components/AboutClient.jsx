@@ -14,7 +14,7 @@ export default function AboutClient() {
     {
       number: "01",
       title: "Direct Founder Engineering",
-      desc: "Traditional agencies sell you with senior pitchmen, then delegate your mission-critical code to entry-level trainees. At TechWebSid, Siddharth Srivastava personally architects and writes every single line.",
+      desc: "Traditional agencies sell you with senior pitchmen, then delegate your mission-critical code to entry-level trainees. At TechWebSid, Siddhartha Srivastava personally architects and writes every single line.",
       accent: "from-purple-600 to-indigo-600",
     },
     {
@@ -84,7 +84,7 @@ export default function AboutClient() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mt-8 text-base sm:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed font-normal"
           >
-            TechWebSid was founded by Siddharth Srivastava in India to unite full-stack web & software engineering with 3D motion videos, creative 3D commercials, and AI video ads — delivered directly for clients worldwide.
+            TechWebSid was founded by Siddhartha Srivastava in India to unite full-stack web & software engineering with 3D motion videos, creative 3D commercials, and AI video ads — delivered directly for clients worldwide.
           </motion.p>
         </div>
       </section>
@@ -109,7 +109,7 @@ export default function AboutClient() {
               </div>
 
               <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-white">
-                Siddharth Srivastava
+                Siddhartha Srivastava
               </h2>
               <span className="text-purple-400 font-semibold text-sm mt-1">
                 Principal Engineer & Digital Architect
@@ -236,7 +236,7 @@ export default function AboutClient() {
           {/* Bottom CTA Banner */}
           <div className="mt-16 text-center p-8 sm:p-12 rounded-3xl bg-gradient-to-r from-purple-950/50 to-indigo-950/50 border border-purple-500/30 flex flex-col sm:flex-row items-center justify-between gap-6">
             <div className="text-center sm:text-left">
-              <h3 className="text-2xl font-black text-white">Ready to collaborate directly with Siddharth?</h3>
+              <h3 className="text-2xl font-black text-white">Ready to collaborate directly with Siddhartha?</h3>
               <p className="text-sm text-slate-400 mt-1">Reserve a dedicated sprint slot before Q2 bookings close.</p>
             </div>
             <Link

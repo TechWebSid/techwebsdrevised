@@ -25,7 +25,7 @@ const monsterVideoJsonLd = {
   "@type": "VideoObject",
   name: "Monster Energy — Unofficial 3D Spec Ad by TechWebSid",
   description:
-    "Unofficial 37-second vertical 3D spec ad created by Siddharth Srivastava at TechWebSid to showcase 3D CGI product animation, kinetic typography, and sound design. Not affiliated with or endorsed by Monster Energy.",
+    "Unofficial 37-second vertical 3D spec ad created by Siddhartha Srivastava at TechWebSid to showcase 3D CGI product animation, kinetic typography, and sound design. Not affiliated with or endorsed by Monster Energy.",
   thumbnailUrl: "https://techwebsid.in/videos/monster-ad-poster.jpg",
   uploadDate: "2026-12-22T00:00:00Z",
   duration: "PT37S",
@@ -44,7 +44,7 @@ const faqJsonLd = {
       name: "Who is the founder of TechWebSid and what services does he offer?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "TechWebSid is founded by Siddharth Srivastava in Lucknow, India. Services include Next.js business websites, e-commerce stores, custom software and web apps, 3D motion videos and product launch films, creative 3D commercial ads, AI video ads, and technical SEO.",
+        text: "TechWebSid is founded by Siddhartha Srivastava in Lucknow, India. Services include Next.js business websites, e-commerce stores, custom software and web apps, 3D motion videos and product launch films, creative 3D commercial ads, AI video ads, and technical SEO.",
       },
     },
     {
@@ -52,7 +52,7 @@ const faqJsonLd = {
       name: "Do you work with international clients outside India?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, absolutely! Siddharth Srivastava and TechWebSid work with international clients across the United States (including Miami and New York businesses like Amoke Luxe Spa and Chef Henry Rivera Consulting), UK, Europe, Australia, UAE, and Canada via WhatsApp, Slack, and Google Meet.",
+        text: "Yes, absolutely! Siddhartha Srivastava and TechWebSid work with international clients across the United States (including Miami and New York businesses like Amoke Luxe Spa and Chef Henry Rivera Consulting), UK, Europe, Australia, UAE, and Canada via WhatsApp, Slack, and Google Meet.",
       },
     },
     {
@@ -84,7 +84,7 @@ const faqJsonLd = {
       name: "Who will I be talking to during the project?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "You communicate 100% directly with Siddharth Srivastava, founder and principal engineer at TechWebSid, via WhatsApp, Slack, phone calls, or Google Meet.",
+        text: "You communicate 100% directly with Siddhartha Srivastava, founder and principal engineer at TechWebSid, via WhatsApp, Slack, phone calls, or Google Meet.",
       },
     },
   ],

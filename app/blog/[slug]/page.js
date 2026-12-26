@@ -109,7 +109,7 @@ export default async function BlogPostPage({ params }) {
           <p className="mt-4 text-sm text-slate-600">
             By{" "}
             <Link href="/about" className="font-bold text-[#6938ef] hover:underline">
-              Siddharth Srivastava
+              Siddhartha Srivastava
             </Link>{" "}
             · Founder, TechWebSid (Lucknow, India)
           </p>

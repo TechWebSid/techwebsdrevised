@@ -130,14 +130,14 @@ export default function WorkClient() {
       category: "Creative & Motion",
       liveUrl: "https://sid-port.vercel.app",
       displayUrl: "sid-port.vercel.app",
-      tagline: "Siddharth Srivastava's official developer portfolio showcasing creative frontend experiments, modern web craft, and interactive 3D physics.",
+      tagline: "Siddhartha Srivastava's official developer portfolio showcasing creative frontend experiments, modern web craft, and interactive 3D physics.",
       impact: "Direct Founder Showcase",
       speed: "Sub-Second Delivery",
       highlights: [
         "Interactive digital craft showcase with magnetic cursor physics",
         "Fluid smooth scrolling with zero jank or frame drops",
         "Curated project case studies and interactive design components",
-        "Direct inquiry routing to Siddharth via WhatsApp and email"
+        "Direct inquiry routing to Siddhartha via WhatsApp and email"
       ],
       tags: ["Portfolio", "Full-Stack", "Creative Frontend", "Sub-1s Speed", "Clean Minimalist"],
       gradient: "from-[#0d1628] via-[#142340] to-[#070d18]",
@@ -222,7 +222,7 @@ export default function WorkClient() {
           </h1>
 
           <p className="mt-5 text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Real websites and high-performance applications designed and engineered directly by Siddharth Srivastava at TechWebSid. Click on any project to experience the live site in action.
+            Real websites and high-performance applications designed and engineered directly by Siddhartha Srivastava at TechWebSid. Click on any project to experience the live site in action.
           </p>
 
           {/* Filter Pills - Mobile Friendly */}
@@ -463,7 +463,7 @@ export default function WorkClient() {
               Want a high-converting website like these for your business?
             </h3>
             <p className="text-xs sm:text-sm text-slate-300 mt-1">
-              Work 1-on-1 directly with Siddharth in India. Fast 2 to 3 weeks delivery with zero agency runaround.
+              Work 1-on-1 directly with Siddhartha in India. Fast 2 to 3 weeks delivery with zero agency runaround.
             </p>
           </div>
 

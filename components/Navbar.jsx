@@ -120,7 +120,7 @@ export default function Navbar() {
                 target="_blank"
                 rel="noreferrer"
                 className="p-2 rounded-full text-emerald-600 hover:bg-emerald-50 border border-transparent hover:border-emerald-200 transition-all active:scale-95"
-                title="Chat with Siddharth on WhatsApp (+91 89570 35412)"
+                title="Chat with Siddhartha on WhatsApp (+91 89570 35412)"
               >
                 <MessageCircle className="w-4 h-4 fill-emerald-500 text-emerald-500" />
               </a>

@@ -8,7 +8,7 @@ import { CheckCircle2 } from "lucide-react";
 export const metadata = {
   title: "Contact & Free Project Quote",
   description:
-    "Contact Siddharth Srivastava at TechWebSid for a free quote on websites, custom software, 3D motion videos, or creative 3D & AI ads.",
+    "Contact Siddhartha Srivastava at TechWebSid for a free quote on websites, custom software, 3D motion videos, or creative 3D & AI ads.",
   alternates: {
     canonical: "https://techwebsid.in/contact",
   },
@@ -63,7 +63,7 @@ export default function ContactPage() {
         </h1>
 
         <p className="mt-6 text-base sm:text-xl text-slate-300 max-w-2xl leading-relaxed">
-          Zero account managers. Zero automated rejection emails. Tell us what you need and get a detailed architectural response from Siddharth at TechWebSid within 12 hours.
+          Zero account managers. Zero automated rejection emails. Tell us what you need and get a detailed architectural response from Siddhartha at TechWebSid within 12 hours.
         </p>
 
         {/* Guarantees Row */}

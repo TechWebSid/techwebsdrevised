@@ -20,8 +20,8 @@ const SUGGESTED_QUERIES = [
   { id: "timeline", label: "⏱️ What is the delivery timeline?", query: "What is your project turnaround time?" },
   { id: "clinic", label: "🏪 I need a site for a clinic / local business", query: "Can you build a website for my clinic or local business?" },
   { id: "store", label: "🛍️ Can you build an online store?", query: "Can you build an online e-commerce store with payments?" },
-  { id: "why", label: "🚀 Why hire Siddharth vs an agency?", query: "Why should I choose Siddharth instead of a big agency?" },
-  { id: "whatsapp", label: "💬 Chat with Siddharth directly", query: "How do I speak with Siddharth directly on WhatsApp?" },
+  { id: "why", label: "🚀 Why hire Siddhartha vs an agency?", query: "Why should I choose Siddhartha instead of a big agency?" },
+  { id: "whatsapp", label: "💬 Chat with Siddhartha directly", query: "How do I speak with Siddhartha directly on WhatsApp?" },
 ];
 
 export default function AIChatbot() {
@@ -33,7 +33,7 @@ export default function AIChatbot() {
     {
       id: "welcome-1",
       sender: "bot",
-      text: "Hello there! 👋 I'm **TechWebSid AI** — your direct guide to Siddharth's web studio in India.\n\nI can instantly answer anything about our **website packages, pricing, timelines, or recommend the best setup** for your business. What are you looking to build?",
+      text: "Hello there! 👋 I'm **TechWebSid AI** — your direct guide to Siddhartha's web studio in India.\n\nI can instantly answer anything about our **website packages, pricing, timelines, or recommend the best setup** for your business. What are you looking to build?",
       time: "Just now",
       suggestions: SUGGESTED_QUERIES.slice(0, 4),
     },
@@ -107,7 +107,7 @@ export default function AIChatbot() {
       q.includes("delivery")
     ) {
       return {
-        text: "⏱️ **Fast, Guaranteed Turnaround**:\n\n• **Business Websites**: Usually ready in **2 to 3 weeks** from kickoff to live launch.\n• **Online Stores & E-Commerce**: Delivered in **3 to 4 weeks** including payments and product setup.\n• **Custom Systems & Portals**: Typically **4 to 6 weeks** depending on complexity.\n\nUnlike big agencies that drag projects out for 3 to 6 months with slow ticket queues, Siddharth shares live interactive preview links every 48 hours so you see real progress.",
+        text: "⏱️ **Fast, Guaranteed Turnaround**:\n\n• **Business Websites**: Usually ready in **2 to 3 weeks** from kickoff to live launch.\n• **Online Stores & E-Commerce**: Delivered in **3 to 4 weeks** including payments and product setup.\n• **Custom Systems & Portals**: Typically **4 to 6 weeks** depending on complexity.\n\nUnlike big agencies that drag projects out for 3 to 6 months with slow ticket queues, Siddhartha shares live interactive preview links every 48 hours so you see real progress.",
         action: {
           label: "🚀 Check Availability for Your Dates",
           url: "https://wa.me/918957035412?text=Hi%20Siddharth,%20can%20you%20share%20your%20current%20project%20availability?",
@@ -127,7 +127,7 @@ export default function AIChatbot() {
       q.includes("samples")
     ) {
       return {
-        text: "🌟 **Siddharth's Featured Live Projects**:\n\n1. **Astro Ashutosh Divyadarshi**: Astrologer & spiritual consultancy platform ([astroashutoshdivyadarshi.com](https://www.astroashutoshdivyadarshi.com/))\n2. **Obys Agency Interactive**: Awwwards-inspired creative studio with kinetic motion design ([obys2.vercel.app](https://obys2.vercel.app/))\n3. **Sid-Port**: Siddharth's creative full-stack developer portfolio ([sid-port.vercel.app](https://sid-port.vercel.app))\n4. **VisionTalk**: Real-time video conferencing & meeting platform ([vision-talk-unxe.vercel.app](https://vision-talk-unxe.vercel.app))\n5. **Shree Shyam Sales**: B2B & retail commercial e-commerce catalog ([shreeshyamsales.vercel.app](https://shreeshyamsales.vercel.app))\n\nEvery project is live and verified!",
+        text: "🌟 **Siddhartha's Featured Live Projects**:\n\n1. **Astro Ashutosh Divyadarshi**: Astrologer & spiritual consultancy platform ([astroashutoshdivyadarshi.com](https://www.astroashutoshdivyadarshi.com/))\n2. **Obys Agency Interactive**: Awwwards-inspired creative studio with kinetic motion design ([obys2.vercel.app](https://obys2.vercel.app/))\n3. **Sid-Port**: Siddhartha's creative full-stack developer portfolio ([sid-port.vercel.app](https://sid-port.vercel.app))\n4. **VisionTalk**: Real-time video conferencing & meeting platform ([vision-talk-unxe.vercel.app](https://vision-talk-unxe.vercel.app))\n5. **Shree Shyam Sales**: B2B & retail commercial e-commerce catalog ([shreeshyamsales.vercel.app](https://shreeshyamsales.vercel.app))\n\nEvery project is live and verified!",
         action: {
           label: "🚀 View All 5 Live Projects",
           url: "/work",
@@ -148,7 +148,7 @@ export default function AIChatbot() {
       return {
         text: "🏥 **Clinics, Doctors & Professional Practices**:\n\nWe build high-trust websites for consultants and practices (such as *Astro Ashutosh Divyadarshi* - https://www.astroashutoshdivyadarshi.com/). Key benefits:\n\n• **1-Click WhatsApp & Phone Appointment Booking**: Direct calls from mobile clients in seconds.\n• **Google Maps & Local Search SEO**: Your business ranks when clients search in your target cities and regions.\n• **High-Trust Reviews & Credentials**: Reassures new visitors instantly.\n• **Under 1s Page Loading**: Never lose an anxious patient or client to a slow, frozen website.",
         action: {
-          label: "📱 Discuss Your Website with Siddharth",
+          label: "📱 Discuss Your Website with Siddhartha",
           url: "https://wa.me/918957035412?text=Hi%20Siddharth,%20I'd%20like%20to%20discuss%20a%20website%20for%20my%20practice/business.",
         },
       };
@@ -194,7 +194,7 @@ export default function AIChatbot() {
       };
     }
 
-    // 6. Why Siddharth vs Agency / Interns / Trainees
+    // 6. Why Siddhartha vs Agency / Interns / Trainees
     if (
       q.includes("why") ||
       q.includes("agency") ||
@@ -204,9 +204,9 @@ export default function AIChatbot() {
       q.includes("hire")
     ) {
       return {
-        text: "👤 **Why Work Directly with Siddharth Srivastava?**:\n\n• **Zero Junior Trainees**: Traditional agencies sell you with seniors, then hand your website to untrained interns. Siddharth personally designs and codes your website from start to finish.\n• **Direct WhatsApp Access**: No support tickets or 3-day email delays — chat directly with your developer.\n• **Custom & Fast**: No bloated, sluggish WordPress templates. Clean, modern code loading in <1 second.\n• **100% Ownership**: You own your domain, code, and content. Zero monthly hostage fees.",
+        text: "👤 **Why Work Directly with Siddhartha Srivastava?**:\n\n• **Zero Junior Trainees**: Traditional agencies sell you with seniors, then hand your website to untrained interns. Siddhartha personally designs and codes your website from start to finish.\n• **Direct WhatsApp Access**: No support tickets or 3-day email delays — chat directly with your developer.\n• **Custom & Fast**: No bloated, sluggish WordPress templates. Clean, modern code loading in <1 second.\n• **100% Ownership**: You own your domain, code, and content. Zero monthly hostage fees.",
         action: {
-          label: "⚡ Connect with Siddharth Directly",
+          label: "⚡ Connect with Siddhartha Directly",
           url: "https://wa.me/918957035412?text=Hi%20Siddharth,%20I'd%20like%20to%20collaborate%20directly%20with%20you.",
         },
       };
@@ -224,7 +224,7 @@ export default function AIChatbot() {
       q.includes("talk")
     ) {
       return {
-        text: "📞 **Direct Contact Details for Siddharth**:\n\n• **WhatsApp & Phone**: [+91 89570 35412](https://wa.me/918957035412)\n• **Email**: [techwebsid@gmail.com](mailto:techwebsid@gmail.com)\n• **Location**: India (Collaborating remotely with clients worldwide)\n• **Typical Reply Time**: Fast response within a few hours on WhatsApp / Email!\n\nClick the button below to start a quick chat right now:",
+        text: "📞 **Direct Contact Details for Siddhartha**:\n\n• **WhatsApp & Phone**: [+91 89570 35412](https://wa.me/918957035412)\n• **Email**: [techwebsid@gmail.com](mailto:techwebsid@gmail.com)\n• **Location**: India (Collaborating remotely with clients worldwide)\n• **Typical Reply Time**: Fast response within a few hours on WhatsApp / Email!\n\nClick the button below to start a quick chat right now:",
         action: {
           label: "💬 Open WhatsApp Chat (+91 89570 35412)",
           url: "https://wa.me/918957035412?text=Hi%20Siddharth,%20I%20found%20your%20website%20and%20would%20like%20to%20chat.",
@@ -301,9 +301,9 @@ export default function AIChatbot() {
 
     // 12. Fallback / Custom queries
     return {
-      text: `Thanks for asking! That's a great question about **"${userQuery}"**.\n\nWhile I am TechWebSid's AI assistant, Siddharth can give you a personalized recommendation, exact quote, and answer any specific details for your project directly on WhatsApp in just a few minutes!`,
+      text: `Thanks for asking! That's a great question about **"${userQuery}"**.\n\nWhile I am TechWebSid's AI assistant, Siddhartha can give you a personalized recommendation, exact quote, and answer any specific details for your project directly on WhatsApp in just a few minutes!`,
       action: {
-        label: `💬 Ask Siddharth on WhatsApp`,
+        label: `💬 Ask Siddhartha on WhatsApp`,
         url: `https://wa.me/918957035412?text=Hi%20Siddharth,%20I%20have%20a%20question:%20${encodeURIComponent(
           userQuery
         )}`,
@@ -443,7 +443,7 @@ export default function AIChatbot() {
                   </div>
                   <p className="text-[11px] text-slate-400 flex items-center gap-1.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 inline-block animate-ping" />
-                    Online • Direct with Siddharth
+                    Online • Direct with Siddhartha
                   </p>
                 </div>
               </div>
@@ -455,7 +455,7 @@ export default function AIChatbot() {
                   href="https://wa.me/918957035412?text=Hi%20Siddharth,%20I'm%20chatting%20with%20your%20website%20AI%20and%20want%20to%20talk%20to%20you%20directly."
                   target="_blank"
                   rel="noopener noreferrer"
-                  title="Direct WhatsApp with Siddharth"
+                  title="Direct WhatsApp with Siddhartha"
                   className="p-2 rounded-xl text-emerald-400 hover:bg-emerald-500/10 hover:text-emerald-300 transition-colors"
                 >
                   <MessageCircle className="w-4 h-4" />

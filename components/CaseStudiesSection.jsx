@@ -165,7 +165,7 @@ export default function CaseStudiesSection() {
           </div>
           <div className="flex flex-col items-start md:items-end gap-3">
             <p className="text-slate-300 max-w-md text-sm sm:text-base font-normal leading-relaxed text-left md:text-right">
-              Explore Siddharth's live verified client websites and applications. Every single project below is live and active.
+              Explore Siddhartha's live verified client websites and applications. Every single project below is live and active.
             </p>
             <Link
               href="/work"

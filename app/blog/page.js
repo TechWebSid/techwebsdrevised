@@ -55,7 +55,7 @@ export default function BlogPage() {
             Practical Guides For <span className="text-[#6938ef]">Web, Software & 3D Ads.</span>
           </h1>
           <p className="mt-5 text-base sm:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed">
-            Straight breakdowns of real pricing, timelines, tech stacks, and ad formats written by Siddharth Srivastava at TechWebSid.
+            Straight breakdowns of real pricing, timelines, tech stacks, and ad formats written by Siddhartha Srivastava at TechWebSid.
           </p>
         </div>
       </section>

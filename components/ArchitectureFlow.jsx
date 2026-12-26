@@ -226,7 +226,7 @@ export default function ArchitectureFlow() {
                   </h3>
                   
                   <p className="mt-1.5 text-xs text-slate-300 max-w-[190px] leading-relaxed">
-                    Siddharth Srivastava builds & tests every screen personally.
+                    Siddhartha Srivastava builds & tests every screen personally.
                   </p>
 
                   <div className="mt-3.5 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-purple-500/20 text-purple-300 text-[11px] font-semibold border border-purple-500/30">

@@ -3,7 +3,7 @@ export default function manifest() {
     name: "TechWebSid — Web Design & Full-Stack Development Studio",
     short_name: "TechWebSid",
     description:
-      "High-performance Next.js websites, online stores, and custom web platforms engineered by Siddharth Srivastava in India.",
+      "High-performance Next.js websites, online stores, and custom web platforms engineered by Siddhartha Srivastava in India.",
     start_url: "/",
     display: "standalone",
     background_color: "#fafafa",

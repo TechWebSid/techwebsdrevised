@@ -101,7 +101,7 @@ export default function OpenGraphImage() {
               lineHeight: 1.4,
             }}
           >
-            Next.js websites, custom web apps, 3D motion videos, and high-converting 3D & AI ads engineered directly by Siddharth Srivastava.
+            Next.js websites, custom web apps, 3D motion videos, and high-converting 3D & AI ads engineered directly by Siddhartha Srivastava.
           </div>
         </div>
 

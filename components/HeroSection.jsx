@@ -199,7 +199,7 @@ export default function HeroSection() {
             <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500" />
           </span>
           <span className="text-xs sm:text-[13px] font-extrabold tracking-wide text-slate-800">
-            TechWebSid <span className="text-slate-400 font-normal">by</span> Siddharth Srivastava <span className="text-slate-400 font-normal">|</span> <span className="text-[#6938ef]">India Studio • Global Delivery</span> <span className="text-slate-400 font-normal">•</span> <span className="text-emerald-600 font-bold">Taking New Projects</span>
+            TechWebSid <span className="text-slate-400 font-normal">by</span> Siddhartha Srivastava <span className="text-slate-400 font-normal">|</span> <span className="text-[#6938ef]">India Studio • Global Delivery</span> <span className="text-slate-400 font-normal">•</span> <span className="text-emerald-600 font-bold">Taking New Projects</span>
           </span>
         </motion.div>
 
@@ -320,7 +320,7 @@ export default function HeroSection() {
           </span>
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/60 border border-slate-200 hover:border-emerald-300 hover:bg-emerald-50/50 transition-colors">
             <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-            Direct 1-on-1 with Siddharth
+            Direct 1-on-1 with Siddhartha
           </span>
         </motion.div>
 

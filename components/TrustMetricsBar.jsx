@@ -16,7 +16,7 @@ export default function TrustMetricsBar() {
     "Google Search & SEO Optimization",
     "100% Full Ownership • No Lock-Ins",
     "Zero Hidden Monthly Agency Fees",
-    "Built Personally By Siddharth",
+    "Built Personally By Siddhartha",
     "Fast 2 to 3 Week Turnaround",
   ];
 
@@ -114,7 +114,7 @@ export default function TrustMetricsBar() {
               You Work Directly With Me. No Junior Trainees.
             </h2>
             <p className="mt-2 text-sm text-slate-300 leading-relaxed font-normal">
-              When you hire TechWebSid, you don't get passed to an entry-level intern or an account manager. Every screen, button, and Google SEO tag is personally built and tested by Siddharth Srivastava.
+              When you hire TechWebSid, you don't get passed to an entry-level intern or an account manager. Every screen, button, and Google SEO tag is personally built and tested by Siddhartha Srivastava.
             </p>
           </div>
 
@@ -123,7 +123,7 @@ export default function TrustMetricsBar() {
             prefetch={true}
             className="flex-shrink-0 inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white text-slate-950 font-black text-xs sm:text-sm uppercase tracking-wider hover:bg-purple-300 transition-all duration-200 active:scale-95 shadow-lg group"
           >
-            <span>Talk With Siddharth</span>
+            <span>Talk With Siddhartha</span>
             <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
           </Link>
         </div>

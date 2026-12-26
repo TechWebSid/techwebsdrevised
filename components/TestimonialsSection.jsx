@@ -24,7 +24,7 @@ export default function TestimonialsSection() {
       liveUrl: "https://shreeshyamsales.vercel.app",
       displayUrl: "shreeshyamsales.vercel.app",
       content:
-        "Siddharth built our complete digital product catalog for Shree Shyam Sales. Earlier, managing customer inquiries and sharing product lists over WhatsApp was messy and time-consuming. With his fast mobile catalog and direct 1-tap WhatsApp ordering, our retail and wholesale buyers can review specifications and send inquiries immediately. It significantly accelerated our order process.",
+        "Siddhartha built our complete digital product catalog for Shree Shyam Sales. Earlier, managing customer inquiries and sharing product lists over WhatsApp was messy and time-consuming. With his fast mobile catalog and direct 1-tap WhatsApp ordering, our retail and wholesale buyers can review specifications and send inquiries immediately. It significantly accelerated our order process.",
       metric: "+180% WhatsApp Inquiries",
       industry: "Commercial & B2B Retail",
       rating: 5,
@@ -40,7 +40,7 @@ export default function TestimonialsSection() {
       liveUrl: "https://www.astroashutoshdivyadarshi.com/",
       displayUrl: "astroashutoshdivyadarshi.com",
       content:
-        "Most of my clients seek urgent astrological guidance and Kundli consultation from their mobile phones. Siddharth crafted a divine, high-trust website that loads in under a second. Devotees and clients can book consultations directly over WhatsApp with just one click. Over 1,500 people have booked through the platform so far. He delivered everything on time with complete transparency.",
+        "Most of my clients seek urgent astrological guidance and Kundli consultation from their mobile phones. Siddhartha crafted a divine, high-trust website that loads in under a second. Devotees and clients can book consultations directly over WhatsApp with just one click. Over 1,500 people have booked through the platform so far. He delivered everything on time with complete transparency.",
       metric: "1,500+ Consultations Booked",
       industry: "Astrology & Consultation",
       rating: 5,
@@ -54,7 +54,7 @@ export default function TestimonialsSection() {
       initialsColor: "from-purple-600 to-indigo-800",
       isRealProject: false,
       content:
-        "We needed a portfolio that reflected the sophistication and minimalism of our architectural projects. Siddharth delivered a sleek, ultra-responsive website in just two weeks with zero hassle. No agency excuses, crystal-clear pricing, and exceptional attention to typography and visual hierarchy.",
+        "We needed a portfolio that reflected the sophistication and minimalism of our architectural projects. Siddhartha delivered a sleek, ultra-responsive website in just two weeks with zero hassle. No agency excuses, crystal-clear pricing, and exceptional attention to typography and visual hierarchy.",
       metric: "2-Week Fast Delivery",
       industry: "Architecture & Design",
       rating: 5,
@@ -68,7 +68,7 @@ export default function TestimonialsSection() {
       initialsColor: "from-sky-600 to-blue-800",
       isRealProject: false,
       content:
-        "Previous agencies wasted two months without delivering a functioning mobile experience. Working directly with Siddharth was straightforward—direct communication, no middlemen, and lightning-fast loading speeds on mobile. Our client inquiry response time dropped drastically.",
+        "Previous agencies wasted two months without delivering a functioning mobile experience. Working directly with Siddhartha was straightforward—direct communication, no middlemen, and lightning-fast loading speeds on mobile. Our client inquiry response time dropped drastically.",
       metric: "0.8s Mobile Load Speed",
       industry: "Logistics & Supply Chain",
       rating: 5,

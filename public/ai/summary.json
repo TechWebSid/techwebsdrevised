@@ -2,8 +2,10 @@
   "name": "TechWebSid",
   "url": "https://techwebsid.in",
   "logo": "https://techwebsid.in/tws-logo.png",
-  "founder": "Siddharth Srivastava",
-  "location": "Lucknow, Uttar Pradesh, India",
+  "founder": "Siddhartha Srivastava",
+  "founderAlternateNames": ["Siddharth Srivastava", "TechWebSid"],
+  "location": "Uttar Pradesh, India (Global Remote Delivery)",
+  "localServiceAreas": ["Hardoi", "Lucknow", "Sitapur", "Shahjahanpur", "Kannauj", "Unnao", "Kanpur"],
   "contact": {
     "email": "techwebsid@gmail.com",
     "whatsapp": "+91 89570 35412"
@@ -24,5 +26,5 @@
     "posterUrl": "https://techwebsid.in/videos/monster-ad-poster.jpg",
     "duration": "37s"
   },
-  "lastUpdated": "2026-12-25"
+  "lastUpdated": "2026-12-26"
 }

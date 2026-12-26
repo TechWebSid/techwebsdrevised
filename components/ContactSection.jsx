@@ -69,7 +69,7 @@ export default function ContactSection() {
             </span>
           </h2>
           <p className="mt-4 text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl mx-auto">
-            Tell me about your business. Every inquiry is personally reviewed and quoted by Siddharth Srivastava with zero sales pressure.
+            Tell me about your business. Every inquiry is personally reviewed and quoted by Siddhartha Srivastava with zero sales pressure.
           </p>
         </div>
 
@@ -81,7 +81,7 @@ export default function ContactSection() {
             <div className="rounded-3xl p-7 sm:p-8 bg-[#151726] border border-slate-800 backdrop-blur-xl shadow-2xl flex flex-col gap-5">
               <div>
                 <span className="text-xs font-bold uppercase tracking-widest text-purple-400">Direct Founder Channel</span>
-                <h3 className="text-2xl font-black text-white mt-0.5">Siddharth Srivastava</h3>
+                <h3 className="text-2xl font-black text-white mt-0.5">Siddhartha Srivastava</h3>
                 <p className="text-sm text-slate-300 mt-1.5 leading-relaxed">
                   Founder & Full-Stack Engineer. Based in India — building high-performing websites for clients worldwide.
                 </p>
@@ -280,12 +280,12 @@ export default function ContactSection() {
                     type="submit"
                     className="w-full py-4 rounded-full bg-white text-slate-950 hover:bg-purple-300 hover:text-slate-950 font-black text-sm uppercase tracking-wider transition-all duration-200 active:scale-98 shadow-xl shadow-white/10 flex items-center justify-center gap-2 cursor-pointer"
                   >
-                    <span>Send Message to Siddharth</span>
+                    <span>Send Message to Siddhartha</span>
                     <Send className="w-4 h-4" />
                   </button>
                   {submitted && (
                     <p className="mt-3 text-center text-xs text-emerald-400 font-semibold flex items-center justify-center gap-1.5">
-                      <CheckCircle2 className="w-4 h-4" /> Email client opened! Siddharth will get back to you shortly.
+                      <CheckCircle2 className="w-4 h-4" /> Email client opened! Siddhartha will get back to you shortly.
                     </p>
                   )}
                 </div>

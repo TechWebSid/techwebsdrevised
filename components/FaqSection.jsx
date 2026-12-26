@@ -50,7 +50,7 @@ export default function FaqSection() {
     {
       category: "Timeline & Process",
       q: "Who will I be talking to during the project?",
-      a: "You communicate 100% directly with Siddharth Srivastava (founder & engineer) via WhatsApp, Slack, phone calls, or Google Meet. There are no account managers, no confusing telephone games, and no delays in getting answers.",
+      a: "You communicate 100% directly with Siddhartha Srivastava (founder & engineer) via WhatsApp, Slack, phone calls, or Google Meet. There are no account managers, no confusing telephone games, and no delays in getting answers.",
     },
     {
       category: "Pricing & Ownership",
@@ -86,7 +86,7 @@ export default function FaqSection() {
             <span className="text-[#6938ef]">Questions.</span>
           </h2>
           <p className="mt-4 text-slate-600 text-sm sm:text-base leading-relaxed">
-            Everything you need to know about working with Siddharth at TechWebSid.
+            Everything you need to know about working with Siddhartha at TechWebSid.
           </p>
         </div>
 
@@ -164,7 +164,7 @@ export default function FaqSection() {
         <div className="mt-10 text-center p-6 rounded-3xl bg-purple-50/90 border border-purple-200/80 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-center sm:text-left">
             <h3 className="text-base font-black text-slate-900">Have a specific question about your business website?</h3>
-            <p className="text-xs sm:text-sm text-slate-600 mt-0.5">Siddharth responds directly within a few hours on WhatsApp.</p>
+            <p className="text-xs sm:text-sm text-slate-600 mt-0.5">Siddhartha responds directly within a few hours on WhatsApp.</p>
           </div>
           <a
             href="https://wa.me/918957035412?text=Hi%20Siddharth,%20I%20have%20a%20question%20about%20getting%20a%20website%20for%20my%20business."

@@ -22,6 +22,7 @@ export default function sitemap() {
       priority: 0.8,
     })),
     { url: `${baseUrl}/about`, lastModified, changeFrequency: "monthly", priority: 0.85 },
+    { url: `${baseUrl}/web-developer-hardoi`, lastModified, changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/contact`, lastModified, changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/privacy`, lastModified, changeFrequency: "yearly", priority: 0.3 },
     { url: `${baseUrl}/terms`, lastModified, changeFrequency: "yearly", priority: 0.3 },

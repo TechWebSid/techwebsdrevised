@@ -93,7 +93,7 @@ export default async function DedicatedServicePage({ params }) {
       "@type": "VideoObject",
       name: "Monster Energy — Unofficial 3D Spec Ad by TechWebSid",
       description:
-        "Unofficial 37-second vertical 3D spec ad created by Siddharth Srivastava at TechWebSid. Not affiliated with or endorsed by Monster Energy.",
+        "Unofficial 37-second vertical 3D spec ad created by Siddhartha Srivastava at TechWebSid. Not affiliated with or endorsed by Monster Energy.",
       thumbnailUrl: "https://techwebsid.in/videos/monster-ad-poster.jpg",
       uploadDate: "2026-12-22T00:00:00Z",
       duration: "PT37S",
